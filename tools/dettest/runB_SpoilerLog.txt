@@ -1,0 +1,1475 @@
+Version:          2.0.0.0 + Isghj's Actorizer Test 101.1
+Settings:         {
+  "UserLogicFileName": "",
+  "CloseCows": true,
+  "ArrowCycling": true,
+  "CritWiggleDisable": true,
+  "DrawHash": false,
+  "ElegySpeedup": true,
+  "FastPush": true,
+  "TrapQuirks": false,
+  "UpdateWorldModels": true,
+  "OcarinaUnderwater": true,
+  "QuestItemStorage": true,
+  "ContinuousDekuHopping": true,
+  "IronGoron": true,
+  "UpdateShopAppearance": true,
+  "ProgressiveUpgrades": false,
+  "TargetHealthBar": true,
+  "ClimbMostSurfaces": true,
+  "FreeScarecrow": true,
+  "FillWallet": true,
+  "AutoInvert": "Always",
+  "GiantMaskAnywhere": true,
+  "DoubleArcheryRewards": true,
+  "HiddenRupeesSparkle": true,
+  "ChestGameMinimap": "Off",
+  "SaferGlitches": true,
+  "BombchuDrops": true,
+  "KegDrops": true,
+  "InstantTransform": true,
+  "BombArrows": true,
+  "FewerHealthDrops": false,
+  "EasyFrameByFrame": false,
+  "FairyMaskShimmer": true,
+  "SkulltulaTokenSounds": true,
+  "MinorDropSparkle": false,
+  "TakeDamageOnEpona": false,
+  "TakeDamageWhileShielding": false,
+  "TakeDamageFromVoid": false,
+  "TakeDamageFromDog": false,
+  "TakeDamageFromGorons": false,
+  "TakeDamageGettingCaught": false,
+  "TakeDamageFromGibdosFaster": false,
+  "TakeDamageFromDexihands": false,
+  "RequiredBossRemains": 4,
+  "LogicMode": "NoLogic",
+  "ItemPlacement": "Bespoke",
+  "EnabledTricks": [],
+  "AddSongs": true,
+  "RandomizeGibdoRequirements": false,
+  "StartingItemMode": "AllowTemporaryItems",
+  "SmallKeyMode": "DoorsOpen, KeepThroughTime",
+  "BossKeyMode": "KeepThroughTime",
+  "StrayFairyMode": "ChestsOnly",
+  "BossRemainsMode": "Default",
+  "PriceMode": "None",
+  "DungeonNavigationMode": "Default",
+  "VictoryMode": "Default",
+  "EntranceMode": "Default",
+  "EnemyMode": "Default",
+  "CustomItemListString": "1fffffff-ffffffff-ffffffff-fffff000--1ffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ffffffff-ff7fffff-ffff83f0-7f003801-ffffffff-ffffffe0-1b7fffff-ffffffff-ffffffff-f003ffff-ffffffff-ffffffff-fffffffe-ffffffff",
+  "CustomStartingItemListString": "------",
+  "RandomStartingItemGroups": [],
+  "CustomJunkLocationsString": "-------------------------------------",
+  "TrapAmount": "Normal",
+  "TrapWeights": {
+    "Ice": 0,
+    "Bomb": 0,
+    "Rupoor": 0,
+    "Nothing": 0
+  },
+  "TrapAppearance": "Anything",
+  "DamageMode": "Default",
+  "DeathMode": "Default",
+  "DamageEffect": "Default",
+  "MovementMode": "Default",
+  "FloorType": "Default",
+  "NutandStickDrops": "Medium",
+  "ClockSpeed": "Default",
+  "HideClock": false,
+  "BlastMaskCooldown": "Instant",
+  "EnableSunsSong": true,
+  "AllowFierceDeityAnywhere": true,
+  "ByoAmmo": false,
+  "DeathMoonCrash": false,
+  "MoonCrashErasesFile": false,
+  "HookshotAnySurface": true,
+  "VanillaMoonTrialAccess": false,
+  "ShortenCutsceneSettings": {
+    "General": "BlastMaskThief, BoatArchery, FishermanGame, MilkBarPerformance, HungryGoron, TatlInterrupts, FasterBankText, GoronVillageOwl, AutomaticCredits, PrincessDelivery, Tingle, JimRunning, Kotake, EverythingElse",
+    "BossIntros": "Odolwa, Goht, Gyorg, Twinmold, Wart, IgosDuIkana, Gomess"
+  },
+  "QuickTextEnabled": true,
+  "Character": "LinkMM",
+  "GossipHintStyle": "Competitive",
+  "GaroHintStyle": "Competitive",
+  "MixGossipAndGaroHints": true,
+  "FreeHints": true,
+  "FreeGaroHints": true,
+  "ClearHints": true,
+  "ClearGaroHints": true,
+  "ImportanceCount": false,
+  "ImportanceCountGaro": false,
+  "TolerantGossipStones": true,
+  "HintsIndicateImportance": true,
+  "OverrideNumberOfRequiredGossipHints": 3,
+  "OverrideNumberOfNonRequiredGossipHints": 3,
+  "OverrideMaxNumberOfClockTownGossipHints": 1,
+  "OverrideNumberOfRequiredGaroHints": 2,
+  "OverrideNumberOfNonRequiredGaroHints": 2,
+  "OverrideMaxNumberOfClockTownGaroHints": 0,
+  "OverrideHintPriorities": [
+    [
+      "MaskBunnyHood",
+      "MaskDonGero",
+      "MaskCaptainHat",
+      "UpgradeMirrorShield"
+    ],
+    [
+      "ItemBottleAliens",
+      "MaskRomani",
+      "SongEpona"
+    ],
+    [
+      "TradeItemPendant",
+      "MaskAllNight",
+      "MaskBlast",
+      "TradeItemMamaLetter",
+      "MaskKeaton"
+    ],
+    [
+      "MaskPostmanHat",
+      "ItemBottleMadameAroma"
+    ],
+    [
+      "UpgradeRazorSword",
+      "UpgradeGildedSword"
+    ]
+  ],
+  "OverrideImportanceIndicatorTiers": [],
+  "PreventDowngrades": true,
+  "UpdateChests": true,
+  "UpdateNPCText": true,
+  "OathHint": false,
+  "RemainsHint": false,
+  "FairyAndSkullHint": false,
+  "FixEponaSword": true,
+  "EnablePictoboxSubject": true,
+  "LenientGoronSpikes": false,
+  "KeepQuestTradeThroughTime": false,
+  "RequiredZoraEggs": 7,
+  "SpeedupBeavers": true,
+  "SpeedupDampe": true,
+  "SpeedupDogRace": true,
+  "SpeedupLabFish": true,
+  "SpeedupBank": true,
+  "SpeedupBabyCuccos": true,
+  "ActorMode": "Actorizer",
+  "FormsItemRestrictionUnlocked": true,
+  "LocationsItemRestrictionUnlocked": true,
+  "FasterCommonFileLoad": true
+}
+Seed:             824229730
+
+ Location                                              Item
+
+ Misc
+Starting Heart Container #1                        -> Swamp Skulltula Spirit
+Starting Heart Container #2                        -> Swamp Skulltula Spirit
+Starting Item                                      -> Sonata of Awakening
+Starting Song                                      -> Ocean Skulltula Spirit
+Starting Sword                                     -> Stone Tower Compass
+
+ Beneath Clocktown
+Pre-Clocktown Chest                                -> Green Rupee
+
+ Clock Tower Roof
+Clock Tower Rooftop Pot                            -> 10 Arrows
+Clock Tower Rooftop Pot 2                          -> Red Rupee
+Clock Tower Rooftop Pot 3                          -> Small Magic Jar
+Clock Tower Rooftop Pot 4                          -> Green Rupee
+Skull Kid                                          -> Piece of Heart
+Skull Kid Song                                     -> Bunny Hood
+
+ South Clock Town
+Clock Tower Clock                                  -> Small Magic Jar
+Clock Tower Clock 2                                -> Large Magic Jar
+Clock Tower Clock 3                                -> Blue Rupee
+Clock Tower Entrance                               -> Fairy
+Clock Town Scrub Trade                             -> Green Rupee
+Postbox                                            -> 5 Bombs
+South Clock Town Final Day Chest                   -> Green Rupee
+South Clock Town Straw Roof Chest                  -> Recovery Heart
+Swamp Scrub Purchase                               -> 10 Arrows
+
+ North Clock Town
+Bombers' Hide and Seek                             -> Red Rupee
+Clock Town Map Purchase                            -> Fairy
+Deku Playground Any Day                            -> Small Magic Jar
+Deku Playground Three Days                         -> Gold Rupee
+Keaton Quiz                                        -> Red Rupee
+North Clock Town Keaton Grass                      -> Green Rupee
+North Clock Town Keaton Grass 2                    -> Deku Nut
+North Clock Town Keaton Grass 3                    -> Fairy
+North Clock Town Keaton Grass 4                    -> Green Rupee
+North Clock Town Keaton Grass 5                    -> Small Magic Jar
+North Clock Town Keaton Grass 6                    -> Green Rupee
+North Clock Town Keaton Grass 7                    -> Green Rupee
+North Clock Town Keaton Grass 8                    -> 10 Arrows
+North Clock Town Keaton Grass 9                    -> Green Rupee
+North Clock Town Tree                              -> Blue Rupee
+Old Lady                                           -> Large Magic Jar
+Postbox                                            -> 5 Bombs
+Town Great Fairy                                   -> Piece of Heart
+Town Great Fairy Non-Human                         -> Big Bomb Bag
+Woodfall Map Purchase                              -> Green Rupee
+
+ Deku Playground Items
+Deku Playground Day 1 Item                         -> Hero's Bow
+Deku Playground Day 1 Item 2                       -> Green Rupee
+Deku Playground Day 1 Item 3                       -> Fairy
+Deku Playground Day 1 Item 4                       -> Green Rupee
+Deku Playground Day 1 Item 5                       -> Fairy
+Deku Playground Day 1 Item 6                       -> Magic Bean
+Deku Playground Day 2 Item                         -> Fairy
+Deku Playground Day 2 Item 2                       -> 5 Bombs
+Deku Playground Day 2 Item 3                       -> Small Magic Jar
+Deku Playground Day 2 Item 4                       -> Blue Rupee
+Deku Playground Day 2 Item 5                       -> Kafei's Mask
+Deku Playground Day 2 Item 6                       -> Fairy
+Deku Playground Day 3 Item                         -> Small Magic Jar
+Deku Playground Day 3 Item 2                       -> Large Magic Jar
+Deku Playground Day 3 Item 3                       -> Deku Stick
+Deku Playground Day 3 Item 4                       -> Rupoor
+Deku Playground Day 3 Item 5                       -> Fairy
+Deku Playground Day 3 Item 6                       -> Blue Rupee
+
+ East Clock Town
+Bombers' Hideout Chest                             -> Large Magic Jar
+East Clock Town Basket                             -> Deku Stick
+East Clock Town Basket 2                           -> Magic Bean
+East Clock Town Basket 3                           -> Green Rupee
+East Clock Town Chest                              -> Fairy
+East Clock Town Crate                              -> Green Rupee
+East Clock Town Target                             -> Blue Rupee
+East Clock Town Target 2                           -> Zora Mask
+East Clock Town Target 3                           -> 10 Arrows
+East Clock Town Target 4                           -> Purple Rupee
+East Clock Town Target 5                           -> Green Rupee
+East Clock Town Target 6                           -> Green Rupee
+Gorman                                             -> Small Magic Jar
+Honey and Darling Any Day                          -> Nothing
+Honey and Darling Three Days                       -> Chateau Romani
+Madame Aroma in Bar                                -> Green Rupee
+Madame Aroma in Office                             -> Green Rupee
+Mayor                                              -> White Frog
+Milk Bar Chateau                                   -> Red Rupee
+Milk Bar Milk                                      -> Fairy
+Observatory Balloon Pot                            -> Blue Rupee
+Observatory Balloon Pot 2                          -> Large Magic Jar
+Observatory Scarecrow Pot                          -> Odolwa's Remains
+Observatory Scarecrow Pot 2                        -> Green Rupee
+Observatory Scarecrow Pot 3                        -> Blue Rupee
+Postbox                                            -> 5 Bombs
+Postman's Freedom Reward                           -> Piece of Heart
+Town Archery #1                                    -> Bottle of Red Potion
+Town Archery #2                                    -> Piece of Heart
+Treasure Chest Game Deku                           -> Large Magic Jar
+Treasure Chest Game Goron                          -> Green Rupee
+Treasure Chest Game Human                          -> Fairy
+Treasure Chest Game Zora                           -> Nothing
+
+ Stock Pot Inn
+Anju and Kafei                                     -> Blue Rupee
+Grandma Long Story                                 -> Great Bay Compass
+Grandma Short Story                                -> Small Magic Jar
+Inn Guest Room Chest                               -> Ice Trap
+Inn Reservation                                    -> Blue Rupee
+Inn Staff Room Chest                               -> Green Rupee
+Midnight Meeting                                   -> Green Rupee
+Stock Pot Inn Mask                                 -> Blue Rupee
+Stock Pot Inn Mask 2                               -> Couple's Mask
+Stock Pot Inn Mask 3                               -> Bottle of Gold Dust
+Toilet Hand                                        -> Fairy
+
+ West Clock Town
+All-Night Mask Purchase                            -> Small Magic Jar
+Bank Reward #1                                     -> Green Rupee
+Bank Reward #2                                     -> Fairy
+Bank Reward #3                                     -> Green Rupee
+Big Bomb Bag Purchase                              -> Small Magic Jar
+Bomb Bag Purchase                                  -> Red Rupee
+Bomb Shop 10 Bombchu                               -> 5 Bombs
+Bomb Shop 10 Bombs                                 -> Green Rupee
+Curiosity Shop Blue Rupee                          -> Snowhead Map
+Curiosity Shop Gold Rupee                          -> Ocean Skulltula Spirit
+Curiosity Shop Purple Rupee                        -> Piece of Heart
+Curiosity Shop Red Rupee                           -> Green Rupee
+Lottery                                            -> Small Magic Jar
+Postman's Game                                     -> Green Rupee
+Rosa Sisters                                       -> Blue Rupee
+Swordsman School Gong                              -> Red Rupee
+Swordsman's School                                 -> Green Rupee
+Swordsman's School Pot                             -> Green Rupee
+Swordsman's School Pot 2                           -> Magic Bean
+Swordsman's School Pot 3                           -> Red Rupee
+Swordsman's School Pot 4                           -> Fairy
+Swordsman's School Pot 5                           -> Blue Rupee
+Trading Post 10 Deku Nuts                          -> Small Magic Jar
+Trading Post 30 Arrows                             -> Large Magic Jar
+Trading Post 50 Arrows                             -> Green Rupee
+Trading Post Deku Stick                            -> Fairy
+Trading Post Fairy                                 -> Green Rupee
+Trading Post Green Potion                          -> Empty Bottle
+Trading Post Hero's Shield                         -> Ice Trap (Zora Mask)
+Trading Post Red Potion                            -> Small Magic Jar
+
+ Laundry Pool
+Curiosity Shop Man #1                              -> Small Magic Jar
+Curiosity Shop Man #2                              -> 5 Bombs
+Frog in the Laundry Pool                           -> Red Rupee
+Guru Guru                                          -> Green Rupee
+Kafei                                              -> Piece of Heart
+Laundry Pool Crate                                 -> Green Rupee
+Laundry Pool Item                                  -> Blue Rupee
+Laundry Pool Item 2                                -> Red Rupee
+Laundry Pool Item 3                                -> Snowhead Boss Key
+
+ Termina Field
+Astronomy Telescope                                -> Red Rupee
+Business Scrub Purchase                            -> Fairy
+Gossip Grotto Fairy                                -> Ocean Skulltula Spirit
+Gossip Stones                                      -> Green Rupee
+Kamaro                                             -> 30 Arrows
+Near Peahat Grotto Butterfly Fairy                 -> Red Rupee
+Takkuri                                            -> Blue Rupee
+Termina Field Above Cow Grotto Invisible Item      -> Fairy
+Termina Field Clam                                 -> Ocean Skulltula Spirit
+Termina Field Clam 2                               -> Green Rupee
+Termina Field Clam 3                               -> Green Rupee
+Termina Field East Gossip Fairy                    -> Large Magic Jar
+Termina Field Grass Chest                          -> Red Rupee
+Termina Field Grass Grotto Chest                   -> Blue Rupee
+Termina Field Guay #1                              -> Green Rupee
+Termina Field Guay #10                             -> Map of Great Bay
+Termina Field Guay #10a                            -> Green Rupee
+Termina Field Guay #11                             -> Swamp Skulltula Spirit
+Termina Field Guay #12                             -> Swamp Skulltula Spirit
+Termina Field Guay #13                             -> 10 Arrows
+Termina Field Guay #14                             -> Small Magic Jar
+Termina Field Guay #15                             -> 10 Bombchu
+Termina Field Guay #15a                            -> Green Rupee
+Termina Field Guay #16                             -> Giant's Mask
+Termina Field Guay #17                             -> Fairy
+Termina Field Guay #18                             -> Large Magic Jar
+Termina Field Guay #19                             -> Green Rupee
+Termina Field Guay #2                              -> Green Rupee
+Termina Field Guay #20                             -> Ocean Skulltula Spirit
+Termina Field Guay #3                              -> Small Magic Jar
+Termina Field Guay #4                              -> Garo's Mask
+Termina Field Guay #5                              -> Green Rupee
+Termina Field Guay #5a                             -> Green Rupee
+Termina Field Guay #6                              -> Green Rupee
+Termina Field Guay #7                              -> Bomb Trap (Lens of Truth)
+Termina Field Guay #8                              -> Green Rupee
+Termina Field Guay #9                              -> Deku Nut
+Termina Field Hidden Grotto Butterfly Fairy        -> Blue Frog
+Termina Field Invisible Item 10                    -> Rupoor
+Termina Field Invisible Item 11                    -> Red Rupee
+Termina Field Invisible Item 2                     -> Goron Lullaby
+Termina Field Invisible Item 3                     -> 10 Arrows
+Termina Field Invisible Item 4                     -> Green Rupee
+Termina Field Invisible Item 5                     -> Blue Rupee
+Termina Field Invisible Item 6                     -> Fairy
+Termina Field Invisible Item 7                     -> Red Rupee
+Termina Field Invisible Item 8                     -> Green Rupee
+Termina Field Lower Rock Grotto Left Hive          -> 10 Arrows
+Termina Field Lower Rock Grotto Right Hive         -> Piece of Heart
+Termina Field Milk Gossip Fairy                    -> Green Rupee
+Termina Field Near Butterflies Grotto Peahat       -> Goron Lullaby Intro
+Termina Field North Gossip Fairy                   -> Gibdo Mask
+Termina Field Northern Ramp Invisible Item         -> Small Magic Jar
+Termina Field Observatory Gossip Fairy             -> Green Rupee
+Termina Field Observatory Soft Soil                -> Green Rupee
+Termina Field Pillar Grotto Chest                  -> Red Rupee
+Termina Field Pillar Item                          -> Fairy
+Termina Field Pillar Pot                           -> Fairy
+Termina Field Pillar Soft Soil                     -> Red Rupee
+Termina Field Pillar Spawned Item                  -> Small Magic Jar
+Termina Field Rock                                 -> Blue Rupee
+Termina Field Rock 2                               -> 10 Arrows
+Termina Field Rock 3                               -> Red Rupee
+Termina Field Rock 4                               -> Piece of Heart
+Termina Field Rock 5                               -> Swamp Skulltula Spirit
+Termina Field Rock 6                               -> Fairy
+Termina Field Rock 7                               -> Red Rupee
+Termina Field Rock 8                               -> 10 Arrows
+Termina Field Rock 9                               -> Red Rupee
+Termina Field Skull Kid Drawing                    -> Swamp Skulltula Spirit
+Termina Field Skull Kid Drawing 2                  -> Song of Time
+Termina Field Skull Kid Drawing 3                  -> Green Rupee
+Termina Field Snow Grotto Dodongos                 -> Red Rupee
+Termina Field Song Wall 0 / 8 / 12 / 16            -> Hero's Shield
+Termina Field Song Wall 0 / 8 / 12 / 16 2          -> Extended Magic Power
+Termina Field Song Wall 0 / 8 / 12 / 16 3          -> Green Rupee
+Termina Field Song Wall 2 / 10 / 14 / 18 / 22      -> Blue Rupee
+Termina Field Song Wall 2 / 10 / 14 / 18 / 22 2    -> Blue Rupee
+Termina Field Song Wall 2 / 10 / 14 / 18 / 22 3    -> Large Magic Jar
+Termina Field Song Wall 4 / 20                     -> Green Rupee
+Termina Field Song Wall 4 / 20 2                   -> Large Magic Jar
+Termina Field Song Wall 4 / 20 3                   -> Blue Rupee
+Termina Field Song Wall Dawn                       -> Piece of Heart
+Termina Field Song Wall Dawn 2                     -> Silver Rupee
+Termina Field Song Wall Dawn 3                     -> 30 Arrows
+Termina Field Song Wall Odd Hours                  -> Green Rupee
+Termina Field Song Wall Odd Hours 2                -> Red Rupee
+Termina Field Song Wall Odd Hours 3                -> Large Magic Jar
+Termina Field South Gossip Fairy                   -> 5 Bombs
+Termina Field South Wall Soft Soil                 -> Red Rupee
+Termina Field Stump Chest                          -> Great Bay Boss Key
+Termina Field Stump Soft Soil                      -> Ocean Skulltula Spirit
+Termina Field Telescope Guay                       -> Heart Container
+Termina Field Tree Item                            -> Piece of Heart
+Termina Field Underwater Chest                     -> Green Rupee
+Termina Field Upper Rock Grotto Butterfly Fairy    -> Large Magic Jar
+Termina Field Wall                                 -> Fairy
+Termina Field Wall 2                               -> Red Rupee
+Termina Field Wall 3                               -> Green Rupee
+Termina Field West Gossip Fairy                    -> Green Rupee
+
+ Road to Southern Swamp
+Path to Swamp Grotto Chest                         -> Blue Rupee
+Path to Swamp Tree                                 -> Large Magic Jar
+Road to Southern Swamp Gossip Fairy                -> 10 Bombs
+Snowhead Map Purchase                              -> Large Magic Jar
+Swamp Archery #1                                   -> Swamp Skulltula Spirit
+Swamp Archery #2                                   -> Blue Rupee
+Woodfall Map Purchase                              -> Green Rupee
+
+ Southern Swamp
+Biggest Bomb Bag Purchase                          -> Green Rupee
+Boat Archery                                       -> 5 Bombs
+Cleared Swamp Owl Grass                            -> Swamp Skulltula Spirit
+Cleared Swamp Owl Grass 2                          -> Blue Rupee
+Cleared Swamp Potion Shop Pot                      -> Blue Rupee
+Cleared Swamp Potion Shop Pot 2                    -> Green Rupee
+Frog in the Swamp                                  -> 10 Arrows
+Kotake                                             -> Small Magic Jar
+Kotake Mushroom Sale                               -> Bomb Trap
+Koume                                              -> Large Magic Jar
+Mystery Woods Grotto Chest                         -> Bomb Trap
+Near Swamp Spider House Grotto Chest               -> Red Potion
+Pictograph Contest Good Photo                      -> Piece of Heart
+Pictograph Contest Standard Photo                  -> Small Magic Jar
+Pictograph Contest Winner                          -> Swamp Skulltula Spirit
+Potion Shop Item                                   -> Ocean Skulltula Spirit
+Potion Shop Pot                                    -> Blue Rupee
+Potion Shop Pot 2                                  -> Red Rupee
+Southern Swamp Gossip Fairy                        -> Red Rupee
+Southern Swamp Owl Grass                           -> Green Rupee
+Southern Swamp Owl Grass 2                         -> Green Rupee
+Swamp Music Statue                                 -> Green Rupee
+Swamp Near Frog Hive                               -> Bomb Trap (Fairy)
+Swamp Near Frog Item                               -> Deku Nut
+Swamp Near Frog Item 2                             -> Green Rupee
+Swamp Scrub Purchase                               -> 10 Arrows
+Swamp Scrub Trade                                  -> Small Magic Jar
+Swamp Spider House Reward                          -> Swamp Skulltula Spirit
+Swamp Tourist Center Roof                          -> Green Rupee
+Witch Shop Blue Potion                             -> Fairy
+Witch Shop Green Potion                            -> Song of Healing
+Witch Shop Red Potion                              -> Piece of Heart
+
+ Swamp Spider House Items
+Swamp Skulltula Gold Room Hive                     -> Blue Rupee
+Swamp Skulltula Gold Room Near Ceiling             -> 30 Arrows
+Swamp Skulltula Gold Room Pillar                   -> Blue Rupee
+Swamp Skulltula Gold Room Wall                     -> Rupoor
+Swamp Skulltula Main Room Jar                      -> 10 Arrows
+Swamp Skulltula Main Room Lower Left Soft Soil     -> Large Magic Jar
+Swamp Skulltula Main Room Lower Right Soft Soil    -> Green Rupee
+Swamp Skulltula Main Room Near Ceiling             -> Green Rupee
+Swamp Skulltula Main Room Pillar                   -> Piece of Heart
+Swamp Skulltula Main Room Upper Pillar             -> Great Bay Map
+Swamp Skulltula Main Room Upper Soft Soil          -> Red Rupee
+Swamp Skulltula Main Room Water                    -> 30 Arrows
+Swamp Skulltula Monument Room Crate 1              -> Green Rupee
+Swamp Skulltula Monument Room Crate 2              -> Red Rupee
+Swamp Skulltula Monument Room Lower Wall           -> Fairy
+Swamp Skulltula Monument Room On Monument          -> Ocean Skulltula Spirit
+Swamp Skulltula Monument Room Torch                -> Small Magic Jar
+Swamp Skulltula Pot Room Behind Vines              -> Green Rupee
+Swamp Skulltula Pot Room Hive 1                    -> Green Rupee
+Swamp Skulltula Pot Room Hive 2                    -> Ice Trap (Cyan Frog)
+Swamp Skulltula Pot Room Jar                       -> Piece of Heart
+Swamp Skulltula Pot Room Pot 1                     -> Large Magic Jar
+Swamp Skulltula Pot Room Pot 2                     -> Fairy
+Swamp Skulltula Pot Room Wall                      -> Large Magic Jar
+Swamp Skulltula Tree Room Grass 1                  -> Green Rupee
+Swamp Skulltula Tree Room Grass 2                  -> Green Rupee
+Swamp Skulltula Tree Room Hive                     -> Blue Rupee
+Swamp Skulltula Tree Room Tree 1                   -> Large Magic Jar
+Swamp Skulltula Tree Room Tree 2                   -> Red Rupee
+Swamp Skulltula Tree Room Tree 3                   -> Green Rupee
+Swamp Spider House Blue Gem                        -> Blue Rupee
+Swamp Spider House Blue Gem 10                     -> Green Rupee
+Swamp Spider House Blue Gem 11                     -> 10 Arrows
+Swamp Spider House Blue Gem 12                     -> Green Rupee
+Swamp Spider House Blue Gem 2                      -> Red Rupee
+Swamp Spider House Blue Gem 3                      -> Fairy
+Swamp Spider House Blue Gem 4                      -> Blue Rupee
+Swamp Spider House Blue Gem 5                      -> Ice Arrow
+Swamp Spider House Blue Gem 6                      -> Small Magic Jar
+Swamp Spider House Blue Gem 7                      -> Bomb Trap (Largest Quiver)
+Swamp Spider House Blue Gem 8                      -> Purple Rupee
+Swamp Spider House Blue Gem 9                      -> Large Magic Jar
+Swamp Spider House Gold Room Soft Soil             -> Green Rupee
+Swamp Spider House Gossip Fairy                    -> Room Key
+Swamp Spider House Invisible Item                  -> Green Rupee
+Swamp Spider House Invisible Item 2                -> Green Rupee
+Swamp Spider House Invisible Item 3                -> Fairy
+Swamp Spider House Invisible Item 4                -> Green Rupee
+Swamp Spider House Invisible Item 5                -> 5 Bombs
+Swamp Spider House Rock Soft Soil                  -> Small Magic Jar
+
+ Deku Palace
+Bean Man                                           -> Woodfall Compass
+Butler                                             -> Purple Rupee
+Deku Palace Grotto Butterfly Fairy                 -> Green Rupee
+Deku Palace Grotto Ledge Chest                     -> Heart Container
+Deku Palace Grotto Soft Soil                       -> Fairy
+Deku Palace Item                                   -> Deku Stick
+Deku Palace Item 10                                -> Large Magic Jar
+Deku Palace Item 11                                -> Blue Rupee
+Deku Palace Item 12                                -> Mountain Title Deed
+Deku Palace Item 13                                -> Piece of Heart
+Deku Palace Item 14                                -> Piece of Heart
+Deku Palace Item 15                                -> Green Rupee
+Deku Palace Item 16                                -> Fairy
+Deku Palace Item 17                                -> Large Magic Jar
+Deku Palace Item 2                                 -> Green Rupee
+Deku Palace Item 3                                 -> Deku Nut
+Deku Palace Item 4                                 -> Green Rupee
+Deku Palace Item 5                                 -> Green Rupee
+Deku Palace Item 6                                 -> Blue Rupee
+Deku Palace Item 7                                 -> Green Rupee
+Deku Palace Item 8                                 -> Rupoor
+Deku Palace Item 9                                 -> Blue Rupee
+Deku Palace Out of Bounds Item                     -> Green Rupee
+Deku Palace Pot                                    -> Oath to Order
+Deku Palace Pot 2                                  -> Deku Stick
+Deku Palace Rupee Cluster                          -> Rupoor
+Deku Palace Rupee Cluster 2                        -> Swamp Skulltula Spirit
+Deku Palace Rupee Cluster 3                        -> Fairy
+Deku Palace Rupee Cluster 4                        -> Piece of Heart
+Deku Palace Rupee Cluster 5                        -> Purple Rupee
+Deku Palace Rupee Cluster 6                        -> Swamp Title Deed
+Deku Palace Rupee Cluster 7                        -> 5 Bombs
+Deku Palace Soft Soil                              -> 5 Bombs
+Deku Palace West Garden                            -> Red Rupee
+Imprisoned Monkey                                  -> 10 Arrows
+
+ Butler Race Items
+Butler Race Dual Pot                               -> Deku Mask
+Butler Race Final Room Item                        -> Lens of Truth
+Butler Race Final Room Item 10                     -> Green Rupee
+Butler Race Final Room Item 2                      -> Blue Rupee
+Butler Race Final Room Item 3                      -> Deku Stick
+Butler Race Final Room Item 4                      -> Ice Trap (30 Arrows)
+Butler Race Final Room Item 5                      -> Ice Trap (Circus Leader's Mask)
+Butler Race Final Room Item 6                      -> Red Rupee
+Butler Race Final Room Item 7                      -> Fairy
+Butler Race Final Room Item 8                      -> Bomb Trap (Piece of Heart)
+Butler Race Final Room Item 9                      -> Red Rupee
+Butler Race Pillar Item                            -> Green Rupee
+Butler Race Pillar Item 2                          -> Deku Stick
+Butler Race Pillar Item 3                          -> Fairy
+Butler Race Pillar Item 4                          -> Blue Rupee
+Butler Race Pillar Item 5                          -> Green Rupee
+Butler Race Pillar Item 6                          -> Blue Rupee
+Butler Race Pillar Item 7                          -> Green Rupee
+Butler Race Pillar Item 8                          -> Fairy
+Butler Race Right Path Item                        -> Green Rupee
+Butler Race Right Path Item 2                      -> 10 Arrows
+Butler Race Right Path Item 3                      -> Green Rupee
+Butler Race Right Path Item 4                      -> Small Magic Jar
+Butler Race Right Path Item 5                      -> Bombchu
+Butler Race Right Path Item 6                      -> Green Rupee
+Butler Race River Item                             -> Green Rupee
+Butler Race River Item 2                           -> Red Rupee
+Butler Race River Item 3                           -> Great Fairy's Mask
+Butler Race River Item 4                           -> Green Rupee
+Butler Race River Item 5                           -> Fairy
+Butler Race River Item 6                           -> Blue Rupee
+
+ Woodfall
+Behind Woodfall Owl Chest                          -> Blue Rupee
+Entrance to Woodfall Chest                         -> 30 Arrows
+Woodfall Bridge Chest                              -> Piece of Heart
+Woodfall Great Fairy                               -> Green Rupee
+Woodfall Item                                      -> Green Rupee
+Woodfall Pot                                       -> 10 Deku Nuts
+Woodfall Pot 2                                     -> Green Rupee
+Woodfall Pot 3                                     -> Bomb Trap (Letter to Mama)
+
+ Woodfall Temple
+Boss Blue Warp                                     -> Fairy
+Frog in Woodfall Temple                            -> Large Magic Jar
+Hero's Bow Chest                                   -> Red Rupee
+Woodfall Boss Heart Container                      -> Blue Rupee
+Woodfall Boss Key Chest                            -> Map of Stone Tower
+Woodfall Boss Warp                                 -> Green Rupee
+Woodfall Compass Chest                             -> Ocean Skulltula Spirit
+Woodfall Map Chest                                 -> Green Rupee
+Woodfall Small Key Chest                           -> 30 Arrows
+Woodfall Temple Dark Room                          -> Bomb Bag
+Woodfall Temple Entrance Hive                      -> 30 Arrows
+Woodfall Temple Entrance Platform                  -> Green Rupee
+Woodfall Temple Entrance Pot                       -> 5 Bombs
+Woodfall Temple Gekko Room Pot                     -> Map of Snowhead
+Woodfall Temple Gekko Room Pot 2                   -> Small Magic Jar
+Woodfall Temple Gekko Room Pot 3                   -> Fairy
+Woodfall Temple Gekko Room Pot 4                   -> Green Rupee
+Woodfall Temple Main Room Switch                   -> 30 Arrows
+Woodfall Temple Pre-Boss Left Pillar Item          -> Small Magic Jar
+Woodfall Temple Pre-Boss Platform Item             -> Large Magic Jar
+Woodfall Temple Pre-Boss Platform Item 2           -> Green Rupee
+Woodfall Temple Pre-Boss Platform Item 3           -> Green Rupee
+Woodfall Temple Pre-Boss Platform Item 4           -> Green Rupee
+Woodfall Temple Pre-Boss Right Pillar Item         -> 30 Arrows
+
+ Path to Mountain Village
+Path to Mountain Village Gossip Fairy              -> 5 Bombs
+Path to Mountain Village Small Snowball            -> Small Magic Jar
+Path to Mountain Village Spring Snowball           -> Green Rupee
+Path to Mountain Village Spring Snowball 2         -> Green Rupee
+Path to Mountain Village Spring Snowball 3         -> Blue Rupee
+
+ Mountain Village
+Darmani                                            -> Large Quiver
+Frog Choir                                         -> 30 Arrows
+Goron Elder                                        -> Blue Rupee
+Goron Graveyard Snowball                           -> Green Rupee
+Goron Graveyard Snowball 2                         -> Silver Rupee
+Hungry Goron                                       -> 30 Arrows
+Keaton Quiz                                        -> Red Rupee
+Mountain Smithy Day 1                              -> Fairy
+Mountain Smithy Day 2                              -> Ice Trap (Goht's Remains)
+Mountain Spring Grotto Chest                       -> Fairy
+Mountain Village Day 1 Snowball                    -> Fairy
+Mountain Village Day 2 Snowball                    -> Blue Rupee
+Mountain Village Day 2 Snowball 2                  -> Blue Rupee
+Mountain Village Day 3 Snowball                    -> Piece of Heart
+Mountain Village Spring Butterfly Fairy            -> 10 Deku Nuts
+Mountain Village Spring Butterfly Fairy 2          -> Red Rupee
+Mountain Village Spring Frog Gossip Fairy          -> Bomb Trap (Bunny Hood)
+Mountain Village Spring Keaton Grass               -> Silver Rupee
+Mountain Village Spring Keaton Grass 2             -> Swamp Skulltula Spirit
+Mountain Village Spring Keaton Grass 3             -> Blue Rupee
+Mountain Village Spring Keaton Grass 4             -> Blast Mask
+Mountain Village Spring Keaton Grass 5             -> Swamp Skulltula Spirit
+Mountain Village Spring Keaton Grass 6             -> Green Rupee
+Mountain Village Spring Keaton Grass 7             -> Green Rupee
+Mountain Village Spring Keaton Grass 8             -> 10 Arrows
+Mountain Village Spring Keaton Grass 9             -> Red Rupee
+Mountain Village Spring Path Gossip Fairy          -> Red Rupee
+Mountain Village Spring Pot                        -> Large Magic Jar
+Mountain Village Spring Snowball                   -> Large Magic Jar
+Mountain Village Spring Snowball 2                 -> Red Rupee
+Mountain Village Spring Snowball 3                 -> Deku Stick
+Mountain Village Spring Snowball 4                 -> Green Rupee
+Mountain Village Spring Stair Item                 -> Silver Rupee
+Mountain Village Winter Pot                        -> 10 Bombchu
+Mountain Village Winter Small Snowball             -> Green Rupee
+Mountain Village Winter Small Snowball 2           -> Green Rupee
+Mountain Village Winter Small Snowball 3           -> Large Magic Jar
+Mountain Village Winter Small Snowball 4           -> Small Magic Jar
+Mountain Village Winter Small Snowball 5           -> Red Rupee
+Mountain Village Winter Small Snowball 6           -> Blue Rupee
+Mountain Waterfall Chest                           -> Bombers' Notebook
+
+ Twin Islands
+Goron Elder                                        -> Blue Rupee
+Goron Race                                         -> Blue Rupee
+Goron Racetrack Grotto Chest                       -> Green Rupee
+Romani Ranch Map Purchase                          -> Green Rupee
+Snowhead Map Purchase                              -> Large Magic Jar
+Twin Islands Cave Chest                            -> Ocean Skulltula Spirit
+Twin Islands Day 1 Snowball                        -> Large Magic Jar
+Twin Islands Day 1 Snowball 2                      -> Fairy
+Twin Islands Day 1 Snowball 3                      -> Red Rupee
+Twin Islands Day 1 Snowball 4                      -> Red Rupee
+Twin Islands Day 1 Snowball 5                      -> Green Rupee
+Twin Islands Day 2 Snowball                        -> 10 Bombs
+Twin Islands Day 2 Snowball 2                      -> Piece of Heart
+Twin Islands Day 2 Snowball 3                      -> Red Rupee
+Twin Islands Day 2 Snowball 4                      -> Piece of Heart
+Twin Islands Day 3 Snowball                        -> Green Rupee
+Twin Islands Day 3 Snowball 2                      -> Fairy
+Twin Islands Day 3 Snowball 3                      -> Ocean Skulltula Spirit
+Twin Islands Day 3 Snowball 4                      -> 10 Arrows
+Twin Islands Day 3 Snowball 5                      -> Silver Rupee
+Twin Islands Ice Grotto Rock Chest                 -> Mirror Shield
+Twin Islands Item                                  -> Silver Rupee
+Twin Islands Item 2                                -> Blue Rupee
+Twin Islands Item 3                                -> Piece of Heart
+Twin Islands Item 4                                -> Blue Rupee
+Twin Islands Ramp Snowball                         -> Fierce Deity's Mask
+Twin Islands Small Snowball                        -> Green Rupee
+Twin Islands Small Snowball 2                      -> Green Rupee
+Twin Islands Underwater Ramp Chest                 -> Piece of Heart
+
+ Goron Race Items
+Goron Racetrack Pot                                -> Fairy
+Goron Racetrack Pot 10                             -> Blue Rupee
+Goron Racetrack Pot 11                             -> Small Magic Jar
+Goron Racetrack Pot 12                             -> Song of Storms
+Goron Racetrack Pot 13                             -> Blue Rupee
+Goron Racetrack Pot 14                             -> 10 Arrows
+Goron Racetrack Pot 15                             -> Fairy
+Goron Racetrack Pot 16                             -> Green Rupee
+Goron Racetrack Pot 17                             -> Piece of Heart
+Goron Racetrack Pot 18                             -> Map of Woodfall
+Goron Racetrack Pot 19                             -> Powder Keg
+Goron Racetrack Pot 2                              -> Red Rupee
+Goron Racetrack Pot 20                             -> Green Rupee
+Goron Racetrack Pot 21                             -> Small Magic Jar
+Goron Racetrack Pot 22                             -> Blue Rupee
+Goron Racetrack Pot 23                             -> Blue Rupee
+Goron Racetrack Pot 24                             -> Purple Rupee
+Goron Racetrack Pot 25                             -> Red Rupee
+Goron Racetrack Pot 26                             -> Red Rupee
+Goron Racetrack Pot 27                             -> Blue Rupee
+Goron Racetrack Pot 28                             -> Swamp Skulltula Spirit
+Goron Racetrack Pot 29                             -> 10 Arrows
+Goron Racetrack Pot 3                              -> Red Rupee
+Goron Racetrack Pot 30                             -> Green Rupee
+Goron Racetrack Pot 4                              -> Piece of Heart
+Goron Racetrack Pot 5                              -> Green Potion
+Goron Racetrack Pot 6                              -> Green Rupee
+Goron Racetrack Pot 7                              -> Red Rupee
+Goron Racetrack Pot 8                              -> Small Magic Jar
+Goron Racetrack Pot 9                              -> Fairy
+
+ Goron Village
+Baby Goron                                         -> Large Magic Jar
+Biggest Bomb Bag Purchase                          -> Green Rupee
+Goron Shop 10 Arrows                               -> 10 Deku Nuts
+Goron Shop 10 Bombs                                -> Heart Container
+Goron Shop Red Potion                              -> Bomb Trap (Don Gero's Mask)
+Goron Shrine Pot                                   -> Green Rupee
+Goron Shrine Pot 10                                -> Piece of Heart
+Goron Shrine Pot 11                                -> Woodfall Map
+Goron Shrine Pot 2                                 -> Green Rupee
+Goron Shrine Pot 3                                 -> Piece of Heart
+Goron Shrine Pot 4                                 -> Blue Rupee
+Goron Shrine Pot 5                                 -> Green Rupee
+Goron Shrine Pot 6                                 -> Piece of Heart
+Goron Shrine Pot 7                                 -> Small Magic Jar
+Goron Shrine Pot 8                                 -> Ocean Skulltula Spirit
+Goron Shrine Pot 9                                 -> Woodfall Boss Key
+Goron Village Large Snowball                       -> Ice Trap (Goron Lullaby)
+Goron Village Large Snowball 2                     -> Ocarina of Time
+Goron Village Large Snowball 3                     -> Small Magic Jar
+Goron Village Large Snowball 4                     -> Green Rupee
+Goron Village Large Snowball 5                     -> Small Magic Jar
+Goron Village Large Snowball 6                     -> Green Rupee
+Goron Village Ledge                                -> 5 Bombs
+Goron Village Small Snowball                       -> Green Rupee
+Goron Village Small Snowball 10                    -> Letter to Kafei
+Goron Village Small Snowball 2                     -> Red Rupee
+Goron Village Small Snowball 3                     -> Piece of Heart
+Goron Village Small Snowball 4                     -> Red Rupee
+Goron Village Small Snowball 5                     -> 10 Deku Nuts
+Goron Village Small Snowball 6                     -> Green Rupee
+Goron Village Small Snowball 7                     -> Green Rupee
+Goron Village Small Snowball 8                     -> 10 Deku Nuts
+Goron Village Small Snowball 9                     -> Rupoor
+Lens Cave Invisible Chest                          -> Piece of Heart
+Lens Cave Rock Chest                               -> Green Rupee
+Lens of Truth Chest                                -> 30 Arrows
+Mountain Scrub Trade                               -> Deku Nut
+Ocean Scrub Purchase                               -> Small Magic Jar
+Powder Keg Challenge                               -> Small Magic Jar
+
+ Path to Snowhead
+Path to Snowhead Grotto Chest                      -> Nothing
+Path to Snowhead Large Snowball                    -> Large Magic Jar
+Path to Snowhead Large Snowball 2                  -> Red Rupee
+Path to Snowhead Large Snowball 3                  -> Fairy
+Path to Snowhead Large Snowball 4                  -> Small Magic Jar
+Path to Snowhead Pillar                            -> Blue Rupee
+Path to Snowhead Spring Snowball                   -> Fairy
+Path to Snowhead Spring Snowball 2                 -> Fairy
+Path to Snowhead Spring Snowball 3                 -> Purple Rupee
+Path to Snowhead Spring Snowball 4                 -> Red Rupee
+
+ Snowhead
+Snowhead Great Fairy                               -> Large Magic Jar
+Snowhead Large Snowball                            -> Blue Rupee
+Snowhead Large Snowball 2                          -> Swamp Skulltula Spirit
+Snowhead Large Snowball 3                          -> Bomb Trap (Fire Arrow)
+Snowhead Large Snowball 4                          -> Deku Nut
+Snowhead Large Snowball 5                          -> Bomb Trap (Stone Tower Boss Key)
+Snowhead Large Snowball 6                          -> Bomb Trap (Crimson Rupee)
+Snowhead Small Snowball                            -> Blue Rupee
+Snowhead Small Snowball 2                          -> Green Rupee
+Snowhead Small Snowball 3                          -> Green Rupee
+Snowhead Small Snowball 4                          -> Light Arrow
+
+ Snowhead Temple
+Boss Blue Warp                                     -> Fairy
+Fire Arrow Chest                                   -> Small Magic Jar
+Snowhead Block Room Chest                          -> Blue Rupee
+Snowhead Boss Heart Container                      -> Piece of Heart
+Snowhead Boss Key Chest                            -> Blue Rupee
+Snowhead Boss Warp                                 -> Piece of Heart
+Snowhead Bridge Room Chest                         -> Green Rupee
+Snowhead Compass Chest                             -> Deku Nut
+Snowhead Icicle Room Chest                         -> Swamp Skulltula Spirit
+Snowhead Main Room Pot                             -> Swamp Skulltula Spirit
+Snowhead Map Chest                                 -> Piece of Heart
+Snowhead Temple Basement                           -> Bombchu
+Snowhead Temple Elevator Room Crate                -> Small Magic Jar
+Snowhead Temple Elevator Room Crate 2              -> Adult Wallet
+Snowhead Temple Elevator Room Crate 3              -> 10 Arrows
+Snowhead Temple Elevator Room Crate 4              -> Green Rupee
+Snowhead Temple Elevator Room Crate 5              -> Green Rupee
+Snowhead Temple Ice Puzzle                         -> Purple Rupee
+Snowhead Temple Icicle Room Frozen Item            -> Mask of Truth
+Snowhead Temple Icicle Room Frozen Item 2          -> Fairy
+Snowhead Temple Icicle Room Frozen Item 3          -> Ocean Skulltula Spirit
+Snowhead Temple Icicle Room Snowball               -> Purple Rupee
+Snowhead Temple Icicle Room Snowball 2             -> Ocean Skulltula Spirit
+Snowhead Temple Icicle Room Snowball 3             -> Green Rupee
+Snowhead Temple Icicle Room Snowball 4             -> Large Magic Jar
+Snowhead Temple Icicle Room Snowball 5             -> Fairy
+Snowhead Temple Icicle Room Wall                   -> Green Rupee
+Snowhead Temple Main Room Wall                     -> Blue Rupee
+Snowhead Temple Map Room Ledge                     -> Small Magic Jar
+Snowhead Temple Pillar Freezards                   -> Piece of Heart
+Snowhead Temple Safety Bridge Pot                  -> Ice Trap (Sonata of Awakening)
+Snowhead Temple Safety Bridge Pot 2                -> Nothing
+Snowhead Temple Twin Block                         -> Rupoor
+
+ Milk Road
+Gorman Bros Milk Purchase                          -> Green Rupee
+Gorman Bros Race                                   -> Green Rupee
+Great Bay Map Purchase                             -> Green Rupee
+Keaton Quiz                                        -> Red Rupee
+Milk Road Gossip Fairy                             -> Green Rupee
+Milk Road Grass                                    -> Green Rupee
+Milk Road Grass 2                                  -> Blue Rupee
+Milk Road Grass 3                                  -> Silver Rupee
+Milk Road Keaton Grass                             -> Red Rupee
+Milk Road Keaton Grass 2                           -> Nothing
+Milk Road Keaton Grass 3                           -> Fairy
+Milk Road Keaton Grass 4                           -> Fairy
+Milk Road Keaton Grass 5                           -> Green Rupee
+Milk Road Keaton Grass 6                           -> Green Rupee
+Milk Road Keaton Grass 7                           -> Blue Rupee
+Milk Road Keaton Grass 8                           -> 5 Bombchu
+Milk Road Keaton Grass 9                           -> Ice Trap (Kokiri Sword)
+Romani Ranch Map Purchase                          -> Green Rupee
+
+ Romani Ranch
+Aliens Defense                                     -> Swamp Skulltula Spirit
+Cremia                                             -> Green Rupee
+Cucco Shack Crate                                  -> Small Magic Jar
+Cucco Shack Diamond Hole                           -> Green Rupee
+Cucco Shack Diamond Hole 2                         -> Blue Rupee
+Cucco Shack Diamond Hole 3                         -> Green Rupee
+Cucco Shack Diamond Hole 4                         -> Small Magic Jar
+Cucco Shack Diamond Hole 5                         -> Ice Trap (Land Title Deed)
+Cucco Shack Diamond Hole 6                         -> Green Rupee
+Cucco Shack Gossip Fairy                           -> Fairy
+Cucco Shack Potted Plant                           -> Blue Rupee
+Dog Race                                           -> Blue Rupee
+Doggy Racetrack Gossip Fairy                       -> Large Magic Jar
+Doggy Racetrack Pot                                -> Blue Rupee
+Doggy Racetrack Pot 2                              -> 10 Arrows
+Doggy Racetrack Pot 3                              -> Keaton Mask
+Doggy Racetrack Pot 4                              -> Green Rupee
+Doggy Racetrack Roof Chest                         -> Swamp Skulltula Spirit
+Doggy Racetrack Soft Soil                          -> Small Magic Jar
+Grog                                               -> Blue Rupee
+Ranch Barn Gossip Fairy                            -> Fire Arrow
+Ranch Barn Hay Item                                -> Large Magic Jar
+Ranch Barn Hay Item 2                              -> 5 Bombs
+Ranch Crate                                        -> Green Rupee
+Ranch Day 1 Soil                                   -> Green Rupee
+Ranch Day 2 or 3 Soil                              -> Fairy
+Ranch Entrance Gossip Fairy                        -> Red Rupee
+Ranch Fence Item                                   -> Piece of Heart
+Ranch Fence Item 2                                 -> Green Rupee
+Ranch Fence Item 3                                 -> 5 Bombs
+Ranch Fence Item 4                                 -> Red Rupee
+Ranch Fence Item 5                                 -> Deku Stick
+Ranch Fence Item 6                                 -> Fairy
+Ranch Tree Gossip Fairy                            -> Blue Rupee
+Romani's Game                                      -> Fairy
+
+ Great Bay Coast
+Baby Zoras                                         -> Fairy
+Behind Fisherman Hut Grotto Chest                  -> Biggest Bomb Bag
+Fisherman Game                                     -> Empty Bottle
+Great Bay Coast Butterfly Fairy                    -> Blue Rupee
+Great Bay Coast Gossip Fairy                       -> Fairy
+Great Bay Coast Ledge                              -> Red Potion
+Great Bay Coast Ledge Grotto Butterfly Fairy       -> Gold Rupee
+Great Bay Coast Ledge Pot                          -> Purple Rupee
+Great Bay Coast Ledge Pot 2                        -> Piece of Heart
+Great Bay Coast Ledge Pot 3                        -> Green Rupee
+Great Bay Coast Palm Tree 1                        -> Ocean Skulltula Spirit
+Great Bay Coast Palm Tree 2                        -> Green Rupee
+Great Bay Coast Palm Tree 3                        -> Green Rupee
+Great Bay Coast Pot                                -> Blue Rupee
+Great Bay Coast Pot 2                              -> Red Rupee
+Great Bay Coast Pot 3                              -> Great Fairy's Sword
+Great Bay Coast Pot 4                              -> Green Rupee
+Great Bay Coast Pot 5                              -> Fairy
+Great Bay Coast Pot 6                              -> Green Rupee
+Great Bay Coast Pot 7                              -> Fairy
+Great Bay Coast Pot 8                              -> Green Rupee
+Great Bay Coast Soft Soil                          -> Nothing
+Great Bay Map Purchase                             -> Green Rupee
+Lab Fish                                           -> Blue Rupee
+Mikau                                              -> Green Rupee
+Ocean Spider House Chest                           -> Green Rupee
+Ocean Spider House Day 1 Reward                    -> Ocean Skulltula Spirit
+Ocean Spider House Day 2 Reward                    -> Ocean Skulltula Spirit
+Ocean Spider House Day 3 Reward                    -> Double Defense
+Stone Tower Map Purchase                           -> Blue Rupee
+
+ Ocean Spider House Items
+Ocean Skulltula 2nd Room Behind Skull 1            -> Green Rupee
+Ocean Skulltula 2nd Room Behind Skull 2            -> 5 Bombs
+Ocean Skulltula 2nd Room Ceiling Edge              -> Swamp Skulltula Spirit
+Ocean Skulltula 2nd Room Ceiling Plank             -> Green Potion
+Ocean Skulltula 2nd Room Jar                       -> Green Rupee
+Ocean Skulltula 2nd Room Lower Pot                 -> Large Magic Jar
+Ocean Skulltula 2nd Room Upper Pot                 -> Blue Rupee
+Ocean Skulltula 2nd Room Webbed Hole               -> Green Rupee
+Ocean Skulltula 2nd Room Webbed Pot                -> 10 Arrows
+Ocean Skulltula Colored Skulls Behind Picture      -> Blue Rupee
+Ocean Skulltula Colored Skulls Ceiling Edge        -> Small Magic Jar
+Ocean Skulltula Colored Skulls Chandelier 1        -> Ocean Skulltula Spirit
+Ocean Skulltula Colored Skulls Chandelier 2        -> Small Magic Jar
+Ocean Skulltula Colored Skulls Chandelier 3        -> Blue Rupee
+Ocean Skulltula Colored Skulls Pot                 -> 5 Bombs
+Ocean Skulltula Entrance Left Wall                 -> Blue Rupee
+Ocean Skulltula Entrance Right Wall                -> Red Rupee
+Ocean Skulltula Entrance Web                       -> Large Magic Jar
+Ocean Skulltula Library Behind Bookcase 1          -> Elegy of Emptiness
+Ocean Skulltula Library Behind Bookcase 2          -> Blue Rupee
+Ocean Skulltula Library Behind Picture             -> Small Magic Jar
+Ocean Skulltula Library Ceiling Edge               -> Red Rupee
+Ocean Skulltula Library Hole Behind Cabinet        -> Green Rupee
+Ocean Skulltula Library Hole Behind Picture        -> Don Gero's Mask
+Ocean Skulltula Library On Corner Bookshelf        -> 10 Arrows
+Ocean Skulltula Storage Room Behind Boat           -> Fairy
+Ocean Skulltula Storage Room Behind Crate          -> Hookshot
+Ocean Skulltula Storage Room Ceiling Web           -> 10 Arrows
+Ocean Skulltula Storage Room Crate                 -> Green Rupee
+Ocean Skulltula Storage Room Jar                   -> Green Rupee
+Oceanside Spider House Entrance Pot                -> Piece of Heart
+Oceanside Spider House Entrance Pot 2              -> Green Rupee
+Oceanside Spider House Entrance Pot 3              -> Green Rupee
+Oceanside Spider House Main Room Pot               -> Small Magic Jar
+Oceanside Spider House Main Room Pot 2             -> Heart Container
+Oceanside Spider House Mask                        -> Fairy
+Oceanside Spider House Mask 2                      -> Fairy
+Oceanside Spider House Mask 3                      -> Deku Stick
+Oceanside Spider House Mask 4                      -> Milk
+Oceanside Spider House Mask 5                      -> Large Magic Jar
+Oceanside Spider House Mask 6                      -> 10 Arrows
+Oceanside Spider House Mask 7                      -> Green Rupee
+Oceanside Spider House Mask 8                      -> 10 Arrows
+Oceanside Spider House Mask 9                      -> Small Magic Jar
+Oceanside Spider House Mask Room Pot               -> Green Rupee
+Oceanside Spider House Mask Room Pot 2             -> Gold Rupee
+Oceanside Spider House Storage Room Pot            -> Ocean Skulltula Spirit
+
+ Zora Cape
+Beaver Race #1                                     -> Large Magic Jar
+Beaver Race #2                                     -> Ocean Skulltula Spirit
+Ocean Great Fairy                                  -> Green Rupee
+Zora Cape Gossip Fairy                             -> Bremen Mask
+Zora Cape Grotto Chest                             -> Piece of Heart
+Zora Cape Jar Game                                 -> Green Rupee
+Zora Cape Ledge With Tree Chest                    -> Green Rupee
+Zora Cape Ledge Without Tree Chest                 -> Green Rupee
+Zora Cape Like-Like                                -> Piece of Heart
+Zora Cape Lone Palm Tree                           -> Small Magic Jar
+Zora Cape Owl Pot                                  -> Green Rupee
+Zora Cape Owl Pot 2                                -> Blue Rupee
+Zora Cape Owl Pot 3                                -> Small Magic Jar
+Zora Cape Owl Pot 4                                -> Fairy
+Zora Cape Rock Palm Tree                           -> Fairy
+Zora Cape Scarecrow Palm Tree                      -> Red Rupee
+Zora Cape Shore Palm Tree 1                        -> Green Rupee
+Zora Cape Shore Palm Tree 2                        -> Fairy
+Zora Cape Underwater Chest                         -> Blue Rupee
+Zora Cape Waterfall Pot                            -> Rupoor
+
+ Zora Hall
+Bad Pictograph of Lulu                             -> Large Magic Jar
+Canyon Scrub Purchase                              -> Ice Trap (Small Magic Jar)
+Evan                                               -> Small Magic Jar
+Good Pictograph of Lulu                            -> Fairy
+Lulu's Room Ledge                                  -> Goht's Remains
+Ocean Scrub Purchase                               -> Small Magic Jar
+Ocean Scrub Trade                                  -> Blue Rupee
+Zora Hall Stage Lights                             -> Large Magic Jar
+Zora Shop 10 Arrows                                -> Blue Rupee
+Zora Shop Hero's Shield                            -> Green Rupee
+Zora Shop Red Potion                               -> 5 Bombs
+
+ Pirates' Fortress Exterior
+Pirates' Fortress Exterior Corner Chest            -> Large Magic Jar
+Pirates' Fortress Exterior Log Chest               -> 5 Bombs
+Pirates' Fortress Exterior Sand Chest              -> Small Magic Jar
+
+ Pirates' Fortress Sewer
+Pirates' Fortress Cage                             -> Hero's Shield
+Pirates' Fortress Cage Pot                         -> Blue Rupee
+Pirates' Fortress Cage Room Barrel                 -> Green Rupee
+Pirates' Fortress Cage Room Barrel 2               -> Red Rupee
+Pirates' Fortress Cage Room Barrel 3               -> Blue Rupee
+Pirates' Fortress Cage Room Barrel 4               -> Purple Rupee
+Pirates' Fortress Cage Room Barrel 5               -> Silver Rupee
+Pirates' Fortress Cage Room Deep Chest             -> Swamp Skulltula Spirit
+Pirates' Fortress Cage Room Shallow Chest          -> Large Magic Jar
+Pirates' Fortress Maze Chest                       -> Blue Rupee
+Pirates' Fortress Sewer Exit Barrel                -> Green Rupee
+Pirates' Fortress Sewer Exit Barrel 2              -> Deku Stick
+Pirates' Fortress Sewer Exit Barrel 3              -> 5 Bombchu
+Pirates' Fortress Sewer Exit Pot                   -> 30 Arrows
+Pirates' Fortress Sewer Exit Pot 2                 -> Piece of Heart
+Pirates' Fortress Sewer Gate Pot                   -> 10 Arrows
+
+ Pirates' Fortress Interior
+Hookshot Chest                                     -> Green Rupee
+Hookshot Room Pot                                  -> Fairy
+Hookshot Room Pot 2                                -> Blue Rupee
+Hookshot Room Skull Flag Forehead                  -> 10 Arrows
+Hookshot Room Skull Flag Forehead 2                -> Bomb Trap (Garo's Mask)
+Hookshot Room Skull Flag Forehead 3                -> Giant Wallet
+Pirates' Fortress Barrel Maze Egg Pot              -> Red Rupee
+Pirates' Fortress Barrel Maze Egg Pot 2            -> Green Rupee
+Pirates' Fortress Guarded Egg Pot                  -> Green Rupee
+Pirates' Fortress Interior Guard Room Chest        -> Nothing
+Pirates' Fortress Interior Lower Chest             -> Piece of Heart
+Pirates' Fortress Interior Tank Chest              -> Captain's Hat
+Pirates' Fortress Interior Upper Chest             -> Blue Rupee
+Pirates' Fortress Item                             -> Map of Romani Ranch
+Pirates' Fortress Item 2                           -> Silver Rupee
+Pirates' Fortress Item 3                           -> Circus Leader's Mask
+Pirates' Fortress Lone Guard Egg Pot               -> Red Rupee
+Pirates' Fortress Skull Flag Left Eye              -> Spin Attack Mastery
+Pirates' Fortress Skull Flag Left Eye 2            -> Blue Rupee
+Pirates' Fortress Skull Flag Left Eye 3            -> Bottle of Chateau Romani
+Pirates' Fortress Skull Flag Right Eye             -> Green Rupee
+Pirates' Fortress Skull Flag Right Eye 2           -> Nothing
+Pirates' Fortress Skull Flag Right Eye 3           -> Blue Rupee
+
+ Pinnacle Rock
+Pinnacle Rock Lower Chest                          -> Blue Rupee
+Pinnacle Rock Pot                                  -> Fairy
+Pinnacle Rock Pot 2                                -> Small Magic Jar
+Pinnacle Rock Pot 3                                -> Kokiri Sword
+Pinnacle Rock Pot 4                                -> Piece of Heart
+Pinnacle Rock Upper Chest                          -> Small Magic Jar
+Seahorses                                          -> Fairy
+
+ Great Bay Temple
+Boss Blue Warp                                     -> Fairy
+Frog in Great Bay Temple                           -> Ice Trap
+Great Bay Boss Heart Container                     -> Silver Rupee
+Great Bay Boss Key Chest                           -> Green Rupee
+Great Bay Boss Warp                                -> Small Magic Jar
+Great Bay Compass Chest                            -> Swamp Skulltula Spirit
+Great Bay Map Chest                                -> Green Rupee
+Great Bay Small Key Chest                          -> Fairy
+Great Bay Temple Bio Babas                         -> Blue Rupee
+Great Bay Temple Dexihand Item                     -> Deku Nut
+Great Bay Temple Dexihand Item 2                   -> Green Rupee
+Great Bay Temple Entrance Room Barrel              -> 10 Bombs
+Great Bay Temple Entrance Torches                  -> Fairy
+Great Bay Temple Green Pump Barrel                 -> Bomb Trap (10 Arrows)
+Great Bay Temple Green Pump Barrel 2               -> 30 Arrows
+Great Bay Temple Green Pump Item                   -> Red Rupee
+Great Bay Temple Green Pump Item 2                 -> 30 Arrows
+Great Bay Temple Green Valve                       -> Blue Rupee
+Great Bay Temple Red Valve Barrel                  -> Pink Frog
+Great Bay Temple Red Valve Barrel 2                -> Small Magic Jar
+Great Bay Temple Red Valve Crate                   -> Blue Rupee
+Great Bay Temple Seesaw Room                       -> Red Rupee
+Great Bay Temple Seesaw Room Pot                   -> Swamp Skulltula Spirit
+Great Bay Temple Water Control Room Item           -> 10 Arrows
+Great Bay Temple Water Control Room Item 2         -> Fairy
+Great Bay Temple Water Control Room Item 3         -> Swamp Skulltula Spirit
+Great Bay Temple Water Control Room Item 4         -> Red Rupee
+Great Bay Temple Water Control Room Item 5         -> Purple Rupee
+Great Bay Temple Waterwheel Room Lower             -> Swamp Skulltula Spirit
+Great Bay Temple Waterwheel Room Upper             -> Rupoor
+Ice Arrow Chest                                    -> Green Rupee
+
+ Road to Ikana
+Invisible Soldier                                  -> 10 Deku Nuts
+Path to Ikana Pillar Chest                         -> Green Rupee
+Road to Ikana Gossip Fairy                         -> Pendant of Memories
+Road to Ikana Grotto Chest                         -> Blue Rupee
+Road to Ikana Pot                                  -> Largest Quiver
+
+ Ikana Graveyard
+Captain Keeta's Chest                              -> Ice Trap
+Dampe Digging                                      -> Blue Rupee
+Dampe's Basement Pot                               -> Rupoor
+Dampe's Basement Pot 2                             -> Blue Rupee
+Dampe's Basement Pot 3                             -> Ocean Skulltula Spirit
+Dampe's Basement Pot 4                             -> Blue Rupee
+Dampe's Basement Pot 5                             -> Ocean Skulltula Spirit
+Dampe's Basement Pot 6                             -> 10 Arrows
+Dampe's Basement Pot 7                             -> Gilded Sword
+Dampe's Basement Pot 8                             -> Green Rupee
+Day 1 Grave Bats                                   -> Fairy
+Day 1 Grave Tablet                                 -> Large Magic Jar
+Ikana Graveyard 2nd Highest Rock                   -> Fairy
+Ikana Graveyard 2nd Lowest Rock                    -> Ocean Skulltula Spirit
+Ikana Graveyard Day 2 Bats                         -> Swamp Skulltula Spirit
+Ikana Graveyard Grass                              -> Large Magic Jar
+Ikana Graveyard Grass 2                            -> Green Rupee
+Ikana Graveyard Grass 3                            -> Map of Clock Town
+Ikana Graveyard Grotto Chest                       -> 30 Arrows
+Ikana Graveyard Highest Rock                       -> Green Rupee
+Ikana Graveyard Lantern                            -> Piece of Heart
+Ikana Graveyard Lantern 10                         -> Rupoor
+Ikana Graveyard Lantern 11                         -> Red Potion
+Ikana Graveyard Lantern 12                         -> Small Magic Jar
+Ikana Graveyard Lantern 2                          -> 50 Arrows
+Ikana Graveyard Lantern 3                          -> Fairy
+Ikana Graveyard Lantern 4                          -> Blue Rupee
+Ikana Graveyard Lantern 5                          -> Blue Rupee
+Ikana Graveyard Lantern 6                          -> Blue Rupee
+Ikana Graveyard Lantern 7                          -> Fairy
+Ikana Graveyard Lantern 8                          -> Milk Bottle
+Ikana Graveyard Lantern 9                          -> Piece of Heart
+Ikana Graveyard Lowest Rock                        -> Piece of Heart
+Ikana Graveyard Middle Rock                        -> Piece of Heart
+Ikana Graveyard Rupee Cluster                      -> Land Title Deed
+Ikana Graveyard Rupee Cluster 2                    -> Red Rupee
+Ikana Graveyard Rupee Cluster 3                    -> Blue Rupee
+Ikana Graveyard Rupee Cluster 4                    -> Fairy
+Ikana Graveyard Rupee Cluster 5                    -> Large Magic Jar
+Ikana Graveyard Rupee Cluster 6                    -> Green Rupee
+Ikana Graveyard Rupee Cluster 7                    -> Small Magic Jar
+Iron Knuckle Chest                                 -> Green Rupee
+Night 1 Grave Pot                                  -> Blue Potion
+Night 1 Grave Pot 2                                -> Green Rupee
+Night 2 Grave Pot                                  -> Bombchu
+Night 2 Grave Pot 2                                -> Green Rupee
+
+ Ikana Canyon
+Canyon Scrub Purchase                              -> Ice Trap (Small Magic Jar)
+Canyon Scrub Trade                                 -> 10 Arrows
+Clock Town Map Purchase                            -> Fairy
+Ikana Canyon Cleared Grass                         -> Blue Rupee
+Ikana Canyon Cleared Grass 2                       -> Blue Rupee
+Ikana Canyon Cleared Grass 3                       -> Recovery Heart
+Ikana Canyon Cleared Grass 4                       -> Blue Rupee
+Ikana Canyon Dock Gossip Fairy                     -> Blue Potion
+Ikana Canyon Grass                                 -> Nothing
+Ikana Canyon Grass 2                               -> Green Rupee
+Ikana Canyon Grass 3                               -> Kamaro's Mask
+Ikana Canyon Grass 4                               -> Rupoor
+Ikana Canyon Ledge                                 -> Red Rupee
+Ikana Canyon Ravine Gossip Fairy                   -> 5 Bombs
+Ikana Canyon Spirit House Gossip Fairy             -> Red Rupee
+Ikana Great Fairy                                  -> Green Rupee
+Pamela's Father                                    -> Green Rupee
+Poe Hut                                            -> Blue Rupee
+Secret Shrine Grotto Chest                         -> Swamp Skulltula Spirit
+Stone Tower Map Purchase                           -> Blue Rupee
+
+ Beneath the Well
+Mirror Shield Chest                                -> Heart Container
+Well Fountain Fairy 1                              -> Blue Rupee
+Well Fountain Fairy 2                              -> Green Rupee
+Well Fountain Fairy 3                              -> Fairy
+Well Fountain Fairy 4                              -> Blue Rupee
+Well Fountain Fairy 5                              -> Blue Rupee
+Well Fountain Fairy 6                              -> Green Rupee
+Well Fountain Fairy 7                              -> Ice Trap (Pictograph Box)
+Well Fountain Fairy 8                              -> 10 Arrows
+Well Left Path Chest                               -> Purple Rupee
+Well Left Path Pot                                 -> Fairy
+Well Left Path Pot 2                               -> Ocean Skulltula Spirit
+Well Left Path Pot 3                               -> Fairy
+Well Left Path Pot 4                               -> Green Rupee
+Well Left Path Pot 5                               -> Red Potion
+Well Right Path Chest                              -> Green Rupee
+
+ Ikana Castle
+Ikana Castle Courtyard Grass                       -> Ocean Skulltula Spirit
+Ikana Castle Courtyard Grass 2                     -> Goron Mask
+Ikana Castle Courtyard Grass 3                     -> Razor Sword
+Ikana Castle Courtyard Grass 4                     -> Green Rupee
+Ikana Castle Courtyard Pot                         -> 10 Deku Nuts
+Ikana Castle Fire Ceiling Room Pot                 -> Piece of Heart
+Ikana Castle Hole Room Pot                         -> Red Rupee
+Ikana Castle Hole Room Pot 2                       -> Green Rupee
+Ikana Castle Hole Room Pot 3                       -> Piece of Heart
+Ikana Castle Hole Room Pot 4                       -> Snowhead Compass
+Ikana Castle Left Staircase Pot                    -> Bomb Trap (Mirror Shield)
+Ikana Castle Pillar                                -> 10 Arrows
+Ikana King                                         -> Ocean Skulltula Spirit
+Ikana King Entry Pot                               -> Deku Nut
+Ikana King Entry Pot 2                             -> 30 Arrows
+Ikana King Entry Pot 3                             -> Rupoor
+Ikana King Pot                                     -> Small Magic Jar
+Ikana King Pot 2                                   -> Ocean Title Deed
+Ikana King Pot 3                                   -> Stone Mask
+
+ Stone Tower
+Inverted Stone Tower Left Chest                    -> Gyorg's Remains
+Inverted Stone Tower Middle Chest                  -> Green Potion
+Inverted Stone Tower Pot                           -> Letter to Mama
+Inverted Stone Tower Pot 2                         -> Small Magic Jar
+Inverted Stone Tower Pot 3                         -> Bombchu
+Inverted Stone Tower Right Chest                   -> Green Rupee
+Stone Tower Lower Scarecrow Pot                    -> Red Rupee
+Stone Tower Lower Scarecrow Pot 2                  -> Fairy
+Stone Tower Lower Scarecrow Pot 3                  -> Silver Rupee
+Stone Tower Lower Scarecrow Pot 4                  -> Green Rupee
+Stone Tower Lower Scarecrow Pot 5                  -> Blue Rupee
+Stone Tower Owl Pot                                -> Piece of Heart
+Stone Tower Owl Pot 2                              -> Blue Rupee
+Stone Tower Owl Pot 3                              -> Blue Rupee
+Stone Tower Owl Pot 4                              -> Moon's Tear
+Stone Tower Soft Soil Lower                        -> Green Rupee
+Stone Tower Soft Soil Upper                        -> Romani's Mask
+Stone Tower Upper Scarecrow Pot                    -> Blue Rupee
+Stone Tower Upper Scarecrow Pot 2                  -> Fairy
+Stone Tower Upper Scarecrow Pot 3                  -> 30 Arrows
+Stone Tower Upper Scarecrow Pot 4                  -> Ocean Skulltula Spirit
+Stone Tower Upper Scarecrow Pot 5                  -> Swamp Skulltula Spirit
+
+ Stone Tower Temple
+Boss Blue Warp                                     -> Fairy
+Giant's Mask Chest                                 -> Green Rupee
+Inverted Stone Tower Temple Death Armos            -> Ocean Skulltula Spirit
+Inverted Stone Tower Temple Dexihand Item          -> Rupoor
+Inverted Stone Tower Temple Dexihand Item 2        -> Fairy
+Inverted Stone Tower Temple Dexihand Item 3        -> 10 Arrows
+Inverted Stone Tower Temple Entrance Sun Switch    -> Large Magic Jar
+Inverted Stone Tower Temple Pre-Boss 2nd Closest Item -> Fairy
+Inverted Stone Tower Temple Pre-Boss 2nd Closest Item 2 -> Green Rupee
+Inverted Stone Tower Temple Pre-Boss 2nd Furthest Item -> Swamp Skulltula Spirit
+Inverted Stone Tower Temple Pre-Boss 2nd Furthest Item 2 -> Fairy
+Inverted Stone Tower Temple Pre-Boss Closest Item  -> Green Rupee
+Inverted Stone Tower Temple Pre-Boss Closest Item 2 -> Green Rupee
+Inverted Stone Tower Temple Pre-Boss Furthest Item -> Fairy
+Inverted Stone Tower Temple Pre-Boss Furthest Item 2 -> Song of Soaring
+Inverted Stone Tower Temple Pre-Boss Item          -> Green Rupee
+Inverted Stone Tower Temple Pre-Boss Item 2        -> Magic Power
+Inverted Stone Tower Temple Pre-Boss Item 3        -> Blue Rupee
+Inverted Stone Tower Temple Updraft Fire Ring      -> Fairy
+Inverted Stone Tower Temple Updraft Frozen Eye     -> Large Magic Jar
+Inverted Stone Tower Temple Updraft Room Item      -> Red Rupee
+Inverted Stone Tower Temple Updraft Room Item 2    -> Nothing
+Inverted Stone Tower Temple Wizzrobe               -> Green Rupee
+Light Arrow Chest                                  -> Large Magic Jar
+Stone Tower Armos Room Chest                       -> 10 Arrows
+Stone Tower Boss Heart Container                   -> Fairy
+Stone Tower Boss Key Chest                         -> Red Rupee
+Stone Tower Boss Warp                              -> All-Night Mask
+Stone Tower Compass Chest                          -> Ocean Skulltula Spirit
+Stone Tower Death Armos Maze Chest                 -> Fairy
+Stone Tower Eyegore Room Chest                     -> Rupoor
+Stone Tower Map Chest                              -> Red Rupee
+Stone Tower Temple Basement Ledge                  -> Purple Rupee
+Stone Tower Temple Bridge Crystal                  -> Fairy
+Stone Tower Temple Eyegore                         -> Pictograph Box
+Stone Tower Temple Eyegore Room Item               -> Green Rupee
+Stone Tower Temple Eyegore Room Item 2             -> Small Magic Jar
+Stone Tower Temple Lava Room Fire Ring             -> Large Magic Jar
+Stone Tower Temple Lava Room Item                  -> Fairy
+Stone Tower Temple Lava Room Item 2                -> Green Rupee
+Stone Tower Temple Lava Room Item 3                -> Swamp Skulltula Spirit
+Stone Tower Temple Lava Room Item 4                -> Green Rupee
+Stone Tower Temple Lava Room Item 5                -> Fairy
+Stone Tower Temple Lava Room Item 6                -> Deku Stick
+Stone Tower Temple Lava Room Ledge                 -> Green Rupee
+Stone Tower Temple Mirror Room Crate               -> Piece of Heart
+Stone Tower Temple Mirror Room Crate 2             -> Blue Rupee
+Stone Tower Temple Mirror Sun Block                -> Silver Rupee
+Stone Tower Temple Mirror Sun Switch               -> Postman's Hat
+Stone Tower Temple Statue Eye                      -> Red Rupee
+Stone Tower Temple Thin Bridge                     -> Fairy
+Stone Tower Temple Thin Bridge Item                -> Mask of Scents
+Stone Tower Temple Thin Bridge Item 2              -> Small Magic Jar
+Stone Tower Temple Thin Bridge Item 3              -> Blue Rupee
+Stone Tower Temple Thin Bridge Item 4              -> 10 Arrows
+Stone Tower Temple Thin Bridge Item 5              -> 30 Arrows
+Stone Tower Temple Thin Bridge Item 6              -> 30 Arrows
+Stone Tower Temple Thin Bridge Item 7              -> Small Magic Jar
+Stone Tower Temple Thin Bridge Item 8              -> Rupoor
+Stone Tower Temple Underwater                      -> Twinmold's Remains
+Stone Tower Temple Wizzrobe Pot                    -> Large Magic Jar
+Stone Tower Updraft Room Chest                     -> Fairy
+
+ Secret Shrine
+Secret Shrine Dinolfos Chest                       -> Piece of Heart
+Secret Shrine Final Chest                          -> Ocean Skulltula Spirit
+Secret Shrine Floating Item                        -> Fairy
+Secret Shrine Floating Item 10                     -> Green Rupee
+Secret Shrine Floating Item 11                     -> Green Rupee
+Secret Shrine Floating Item 12                     -> Green Rupee
+Secret Shrine Floating Item 13                     -> Green Rupee
+Secret Shrine Floating Item 14                     -> Blue Rupee
+Secret Shrine Floating Item 15                     -> Small Magic Jar
+Secret Shrine Floating Item 16                     -> Small Magic Jar
+Secret Shrine Floating Item 17                     -> 30 Arrows
+Secret Shrine Floating Item 2                      -> 30 Arrows
+Secret Shrine Floating Item 3                      -> Red Rupee
+Secret Shrine Floating Item 4                      -> Fairy
+Secret Shrine Floating Item 5                      -> 10 Arrows
+Secret Shrine Floating Item 6                      -> 30 Arrows
+Secret Shrine Floating Item 7                      -> Blue Rupee
+Secret Shrine Floating Item 8                      -> Stone Tower Boss Key
+Secret Shrine Floating Item 9                      -> Small Magic Jar
+Secret Shrine Garo Master Chest                    -> Blue Rupee
+Secret Shrine Soft Soil                            -> Blue Rupee
+Secret Shrine Underwater Pot                       -> Green Rupee
+Secret Shrine Underwater Pot 2                     -> Fairy
+Secret Shrine Underwater Pot 3                     -> Blue Rupee
+Secret Shrine Underwater Pot 4                     -> Stone Tower Map
+Secret Shrine Underwater Pot 5                     -> Green Rupee
+Secret Shrine Wart Chest                           -> Red Rupee
+Secret Shrine Wizzrobe Chest                       -> Red Rupee
+
+ The Moon
+Deku Trial Bonus                                   -> Blue Rupee
+Deku Trial Left Closer Gossip Fairy                -> Small Magic Jar
+Deku Trial Left Middle Gossip Fairy                -> Green Rupee
+Deku Trial Right Closer Gossip Fairy               -> Fairy
+Deku Trial Right Further Gossip Fairy              -> Epona's Song
+Deku Trial Right Middle Gossip Fairy               -> Fairy
+Goron Trial Bonus                                  -> Green Rupee
+Goron Trial End Gossip Fairy                       -> Red Rupee
+Goron Trial First Set Gossip Fairy                 -> Small Magic Jar
+Goron Trial First Set Gossip Fairy 2               -> Red Rupee
+Goron Trial Second Set Gossip Fairy                -> Fairy
+Goron Trial Second Set Gossip Fairy 2              -> Blue Rupee
+Link Trial Bonus                                   -> Small Magic Jar
+Link Trial First Gossip Fairy                      -> Blue Rupee
+Link Trial Garo Master Chest                       -> Purple Rupee
+Link Trial Iron Knuckle Fairy                      -> Heart Container
+Link Trial Iron Knuckle Fairy 2                    -> Fairy
+Link Trial Last Gossip Fairy                       -> Red Rupee
+Link Trial Pot                                     -> Red Rupee
+Link Trial Pot 2                                   -> 10 Arrows
+Link Trial Pot 3                                   -> Cyan Frog
+Link Trial Pot 4                                   -> New Wave Bossa Nova
+Link Trial Second Gossip Fairy                     -> Milk
+Majora Child                                       -> 10 Arrows
+Moon Butterfly Fairy 1                             -> Green Rupee
+Moon Butterfly Fairy 10                            -> Ice Trap (10 Bombchu)
+Moon Butterfly Fairy 11                            -> Green Rupee
+Moon Butterfly Fairy 12                            -> Green Rupee
+Moon Butterfly Fairy 2                             -> Large Magic Jar
+Moon Butterfly Fairy 3                             -> Blue Rupee
+Moon Butterfly Fairy 4                             -> 10 Arrows
+Moon Butterfly Fairy 5                             -> Green Rupee
+Moon Butterfly Fairy 6                             -> Piece of Heart
+Moon Butterfly Fairy 7                             -> Red Rupee
+Moon Butterfly Fairy 8                             -> Rupoor
+Moon Butterfly Fairy 9                             -> Fairy
+Zora Trial Bonus                                   -> Green Rupee
+Zora Trial Gossip Fairy                            -> Crimson Rupee
+Zora Trial Gossip Fairy 2                          -> Large Magic Jar
+Zora Trial Gossip Fairy 3                          -> 10 Deku Nuts
+Zora Trial Gossip Fairy 4                          -> Green Rupee
+Zora Trial Gossip Fairy 5                          -> Green Rupee
+
+
+ Gossip Stone                 Message
+CanyonDock                -> It seems Mountain Smithy Day 1 possesses a Fairy...
+CanyonRavine              -> I hear Old Lady conceals a Large Magic Jar...
+CanyonRoad                -> I hear Letter to Kafei Delivery holds a Piece of Heart then a Small Magic Jar then 5 Bombs...
+CanyonSpiritHouse         -> They say Madame Aroma in Bar leads to a Green Rupee...
+GaroCanyonLower1          -> JUNK - They say wearing the Bremen Mask increases your chances of beating the Gorman bros...
+GaroCanyonLower2          -> They say All-Night Mask Purchase conceals a Small Magic Jar...
+GaroCanyonUpper1          -> I hear Letter to Kafei Delivery conceals a Piece of Heart then a Small Magic Jar then 5 Bombs...
+GaroCanyonUpper1WithStorms -> It appears Hungry Goron possesses 30 Arrows...
+GaroCanyonUpper2          -> JUNK - They say the blue dog shall prevail...
+GaroCanyonUpper2WithStorms -> I hear All-Night Mask Purchase brings a Small Magic Jar...
+GaroCanyonUpper3          -> It appears Path to Snowhead is a foolish choice...
+GaroCanyonUpper3WithStorms -> JUNK - They say items are random...
+GaroCanyonUpper4          -> I hear Ranch Sisters Defense conceals a Swamp Skulltula Spirit then a Green Rupee...
+GaroCanyonUpper4WithStorms -> It appears Grog conceals a Blue Rupee...
+GaroCastleLower1          -> I hear Romani's Game brings a Fairy...
+GaroCastleLower2          -> It seems Old Lady conceals a Large Magic Jar...
+GaroCastleLower3          -> It appears Madame Aroma in Bar yields a Green Rupee...
+GaroCastleUpper           -> Apparently Mirror Shield Chest holds a Heart Container...
+GaroMaster                -> JUNK - I overheard something useful 
+GaroWithIgosDefeated      -> It seems North Clock Town is a foolish choice...
+MilkRoad                  -> JUNK - They say that Jimmie1717's mod lottery is RIGGED
+MoonMaskAllNight          -> It seems Stone Tower Boss Warp holds an All-Night Mask...
+MoonMaskAllNightClear     -> It seems Stone Tower Boss Warp brings an All-Night Mask...
+MoonMaskBlast             -> They say Mountain Village Spring Keaton Grass 4 holds a Blast Mask...
+MoonMaskBlastClear        -> They say Mountain Village Spring Keaton Grass 4 possesses a Blast Mask...
+MoonMaskBremen            -> They say Zora Cape Gossip Fairy brings a Bremen Mask...
+MoonMaskBremenClear       -> Apparently Zora Cape Gossip Fairy leads to a Bremen Mask...
+MoonMaskBunnyHood         -> Apparently Skull Kid Song possesses a Bunny Hood...
+MoonMaskBunnyHoodClear    -> Apparently Skull Kid Song holds a Bunny Hood...
+MoonMaskCaptainHat        -> Apparently Pirates' Fortress Interior Tank Chest possesses the Captain's Hat...
+MoonMaskCaptainHatClear   -> Apparently Pirates' Fortress Interior Tank Chest leads to the Captain's Hat...
+MoonMaskCircusLeader      -> Apparently Pirates' Fortress Item 3 leads to the Circus Leader's Mask...
+MoonMaskCircusLeaderClear -> It seems Pirates' Fortress Item 3 brings the Circus Leader's Mask...
+MoonMaskCouple            -> It seems Stock Pot Inn Mask 2 holds the Couple's Mask...
+MoonMaskCoupleClear       -> I hear Stock Pot Inn Mask 2 holds the Couple's Mask...
+MoonMaskDonGero           -> Apparently Ocean Skulltula Library Hole Behind Picture possesses Don Gero's Mask...
+MoonMaskDonGeroClear      -> Apparently Ocean Skulltula Library Hole Behind Picture possesses Don Gero's Mask...
+MoonMaskGaro              -> They say Termina Field Guay 4 holds the Garo's Mask...
+MoonMaskGaroClear         -> It appears Termina Field Guay 4 yields the Garo's Mask...
+MoonMaskGiant             -> I hear Termina Field Guay 16 possesses the Giant's Mask...
+MoonMaskGiantClear        -> It seems Termina Field Guay 16 brings the Giant's Mask...
+MoonMaskGibdo             -> It seems Termina Field North Gossip Fairy yields the Gibdo Mask...
+MoonMaskGibdoClear        -> Apparently Termina Field North Gossip Fairy leads to the Gibdo Mask...
+MoonMaskGreatFairy        -> They say Butler Race River Item 3 yields the Great Fairy's Mask...
+MoonMaskGreatFairyClear   -> It seems Butler Race River Item 3 brings the Great Fairy's Mask...
+MoonMaskKafei             -> They say Deku Playground Day 2 Item 5 leads to Kafei's Mask...
+MoonMaskKafeiClear        -> They say Deku Playground Day 2 Item 5 holds Kafei's Mask...
+MoonMaskKamaro            -> They say Ikana Canyon Grass 3 holds Kamaro's Mask...
+MoonMaskKamaroClear       -> They say Ikana Canyon Grass 3 yields Kamaro's Mask...
+MoonMaskKeaton            -> They say Doggy Racetrack Pot 3 brings a Keaton Mask...
+MoonMaskKeatonClear       -> It appears Doggy Racetrack Pot 3 brings a Keaton Mask...
+MoonMaskPostmanHat        -> I hear Stone Tower Temple Mirror Sun Switch conceals a Postman's Hat...
+MoonMaskPostmanHatClear   -> I hear Stone Tower Temple Mirror Sun Switch holds a Postman's Hat...
+MoonMaskRomani            -> It seems Stone Tower Soft Soil Upper brings Romani's Mask...
+MoonMaskRomaniClear       -> It appears Stone Tower Soft Soil Upper possesses Romani's Mask...
+MoonMaskScents            -> It seems Stone Tower Temple Thin Bridge Item brings a Mask of Scents...
+MoonMaskScentsClear       -> I hear Stone Tower Temple Thin Bridge Item conceals a Mask of Scents...
+MoonMaskStone             -> Apparently Ikana King Pot 3 conceals a Stone Mask...
+MoonMaskStoneClear        -> Apparently Ikana King Pot 3 conceals a Stone Mask...
+MoonMaskTruth             -> It appears Snowhead Temple Icicle Room Frozen Item conceals the Mask of Truth...
+MoonMaskTruthClear        -> Apparently Snowhead Temple Icicle Room Frozen Item conceals the Mask of Truth...
+MountainPath              -> It seems North Clock Town is a foolish choice...
+MountainSpringFrog        -> JUNK - They say the gold dog cheats...
+MountainSpringPath        -> It seems Postman's Freedom Reward holds a Piece of Heart...
+OceanFortress             -> It seems Captain Keeta's Chest conceals an Ice Trap...
+OceanZoraGame             -> It seems Postman's Freedom Reward brings a Piece of Heart...
+RanchBarn                 -> They say Romani's Game brings a Fairy...
+RanchCuccoShack           -> It appears Termina Field is a foolish choice...
+RanchEntrance             -> JUNK - They say the best button for bombchus is ...
+RanchRacetrack            -> JUNK - They say the best button for bombchus is ...
+RanchTree                 -> I hear Ranch Sisters Defense holds a Swamp Skulltula Spirit then a Green Rupee...
+SwampPotionShop           -> I hear Mountain Smithy Day 1 brings a Fairy...
+SwampRoad                 -> JUNK - They say wearing the Bremen Mask increases your chances of beating the Gorman bros...
+SwampSpiderHouse          -> It seems Mirror Shield Chest possesses a Heart Container...
+TerminaEast               -> Apparently Grog leads to a Blue Rupee...
+TerminaGossipDrums        -> It appears Captain Keeta's Chest brings an Ice Trap...
+TerminaGossipGuitar       -> They say Hungry Goron brings 30 Arrows...
+TerminaGossipLarge        -> Apparently Great Bay Temple is a foolish choice...
+TerminaGossipPipes        -> I hear Termina Field is a foolish choice...
+TerminaMilk               -> I hear East Clock Town is a foolish choice...
+TerminaNorth              -> I hear Path to Snowhead is a foolish choice...
+TerminaObservatory        -> JUNK - My body craves for the touch of mashed potatoes...
+TerminaSouth              -> It appears Great Bay Temple is a foolish choice...
+TerminaWest               -> Apparently East Clock Town is a foolish choice...
+
+ Sample Injections:
+===================

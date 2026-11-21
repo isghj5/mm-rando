@@ -5693,9 +5693,10 @@ namespace MMR.Randomizer.GameObjects
         [ActorInstanceSize(0x2018)]
         [ObjectListIndex(Object.Fb)]
         [CheckRestricted(Item.HeartPieceLabFish)]
-        [WaterVariants(0)]
+        [WaterVariants(0)] // all vanilla starts with two
         [UnkillableAllVariants]
-        [RemovalChance(90), PlacementWeight(90)] // almost always randomized, lets reduce
+        [VariantsWithRoomMax(max: 2, variant:0)] // more than 2 crashes because of out of bounds
+        [RemovalChance(90), PlacementWeight(70)] // almost always randomized, lets reduce
         //[ForbidFromScene(Scene.MarineLab)]
         //[EnemizerScenesPlacementBlock(Scene.GreatBayCoast, Scene.ZoraCape)] // issue: if both fish and labfish spawn, they eat, and cutscene locks
         LabFish = 0x1F1, // En_Fish2
