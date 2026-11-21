@@ -99,6 +99,7 @@ namespace MMR.Randomizer.GameObjects
         [EnemizerSceneBlockSensitive(Actor.DekuBaba, -1)] // this this is required to keep it off of withered as well
         [EnemizerSceneBlockSensitive(Actor.LargeWoodenCrate, -1)] // standing next to the buisness scrub
         [EnemizerSceneBlockSensitive(Actor.Bombiwa, -1)] // hotspring grotto, can cover the chest
+        [EnemizerSceneBlockSensitive(Actor.BugsFishButterfly, -1)] // the butterfly in bean grotto
         /* ****** GOSSIP GROTTO ACTORS ***** */
         [EnemizerSceneBlockSensitive(Actor.Wolfos, -1)] // if actorizer, one gossip stone is left alone the rest are randomized (this actor is used as placeholder)
         [EnemizerSceneBlockSensitive(Actor.Snapper, -1)] // if actorizer, one gossip stone is left alone the rest are randomized (this actor is used as placeholder)
