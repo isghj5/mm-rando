@@ -847,6 +847,7 @@ namespace MMR.Randomizer.GameObjects
 
         [FileID(1366)]
         [SceneInternalId(0x48)]
+        [DynaHeadroom(400, 400)] // the scene has almost no actors, the highest I could test is 150, but just ot be sure
         GoronVillageSpring = 0x45,
 
         [FileID(1369)]
@@ -893,7 +894,7 @@ namespace MMR.Randomizer.GameObjects
 
         [FileID(1409)]
         [SceneInternalId(0x4D)]
-        [DynaHeadroom(475, 400)] // poly:504 was crashing +2
+        [DynaHeadroom(350, 350)] // poly:504 was crashing +2, 450 still got a crash on a stream I think
         [EnemizerSceneEnemyReplacementBlock(originalEnemy: Actor.SquareSign,
             Actor.GibdoWell, Actor.GibdoWell)] // can stunlock at the door, doesnt stay down long enough
         [EnemizerSceneBlockSensitive(Actor.SquareSign, -1)] // long can block the small snowball, wide can block the door

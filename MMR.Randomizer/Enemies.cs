@@ -2109,13 +2109,15 @@ namespace MMR.Randomizer
 
                 // bug: if the main actor is set to never spawn, and you use this for a new injected actor, the main actor will be added to the list
 
-                if (TestHardSetObject(GameObjects.Scene.TerminaField, ActorEnum.Leever, ActorEnum.UnusedKeikokuWaterFountain)) continue;
+                if (TestHardSetObject(GameObjects.Scene.TerminaField, ActorEnum.Leever, ActorEnum.AnjusGrandmaCredits)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.SouthClockTown, ActorEnum.BuisnessScrub, ActorEnum.BeanSeller)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.Grottos, ActorEnum.SoftSoilAndBeans, ActorEnum.PunchableStoneTowerPillars)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.Grottos, ActorEnum.Peahat, ActorEnum.BetaVampireGirl)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.DoggyRacetrack, ActorEnum.ClayPot, ActorEnum.BedroomPostman)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.ClockTowerInterior, ActorEnum.HappyMaskSalesman, ActorEnum.Evan)) continue;
-                if (TestHardSetObject(GameObjects.Scene.RoadToSouthernSwamp, ActorEnum.BadBat, ActorEnum.PoeSisters)) continue;
+                if (TestHardSetObject(GameObjects.Scene.GoronVillageSpring, ActorEnum.SquareSign, ActorEnum.PunchableStoneTowerPillars)) continue;
+
+                if (TestHardSetObject(GameObjects.Scene.GoronVillageSpring, ActorEnum.BuisnessScrub, ActorEnum.MilkbarChairs)) continue;
 
                 //if (TestHardSetObject(GameObjects.Scene.ZoraHall, ActorEnum.RegularZora, ActorEnum.DragonFly)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.OceanSpiderHouse, ActorEnum.Seth1, ActorEnum.BeanSeller)) continue;
