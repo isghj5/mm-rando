@@ -35,6 +35,8 @@ namespace MMR.Randomizer.GameObjects
 
         [FileID(1154)]
         [SceneInternalId(0x10)]
+        [EnemizerSceneEnemyReplacementBlock(Actor.Cremia,
+            Actor.ClocktowerGearsAndOrgan)] // can block the cows
         RanchBuildings = 0x03,
 
         [FileID(1158)]
