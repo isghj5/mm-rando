@@ -3551,9 +3551,9 @@ namespace MMR.Randomizer
 
             ACTORSENABLED = randomized.Settings.ActorMode == ActorMode.Actorizer || randomized.Settings.ActorMode == ActorMode.EnemizerOutForBlood;
 
+            InjectedActors.Clear();
             PrepareEnemyLists();
             JunkDetection.PrepareJunkItems(randomized);
-
 
             SceneUtils.ReadExternalSceneFiles();
             SceneUtils.ReadSceneTable();
