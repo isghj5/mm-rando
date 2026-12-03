@@ -167,6 +167,7 @@ namespace MMR.Randomizer.Models.Rom
 
             // wasnt there a list of lists to static list we had?
             this.Variants = SortedVariants.SelectMany(x => x).ToList();
+            this.RespawningVariants = injected.respawningVariants.ToList();
             this.VariantsWithRoomMax = injected.limitedVariants;
             this.UnplaceableVariants = this.ActorEnum.GetUnPlacableVariants();
             this.OnlyOnePerRoom = injected.onlyOnePerRoom;
