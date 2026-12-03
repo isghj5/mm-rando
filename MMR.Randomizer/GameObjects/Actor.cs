@@ -926,7 +926,7 @@ namespace MMR.Randomizer.GameObjects
             Scene.GoronShrine, Scene.MountainSmithy, Scene.GoronRacetrack,  // no snow, but entering from snowy area is also crash
             Scene.SnowheadTemple, Scene.WoodfallTemple, Scene.GreatBayTemple, Scene.StoneTowerTemple, Scene.InvertedStoneTowerTemple)] // with randomized dungeons, entering from snowy area
         */
-        [PlacementWeight(60)]
+        [PlacementWeight(20)]
         Demo_Kankyo = 0x49, // lost woods living fairy dust
 
         [EnemizerEnabled]
@@ -1147,7 +1147,7 @@ namespace MMR.Randomizer.GameObjects
             Scene.DoggyRacetrack
         )]
         [UnkillableAllVariants]
-        [PlacementWeight(90)]
+        [PlacementWeight(100)]
         ObjectKankyo = 0x51, // Object_Kankyo
 
         Empty52 = 0x52,
@@ -5508,7 +5508,7 @@ namespace MMR.Randomizer.GameObjects
         [UnkillableAllVariants]
         [ForbidFromScene(Scene.PathToMountainVillage)]
         [BlockingVariantsAll]
-        [PlacementWeight(80)]
+        [PlacementWeight(100)]
         LargeSnowball = 0x1DC, // Obj_Snowball
 
         [FileID(438)]
@@ -5595,7 +5595,7 @@ namespace MMR.Randomizer.GameObjects
         [GroundVariants(0xFF00, 0xFF01, 0, 1)]
         [DifficultVariants(1, 0xF001)]
         [VariantsWithRoomMax(max: 1, variant: 1, 0xF001)] // limit the bigger one
-        [PlacementWeight(90)]
+        [PlacementWeight(100)]
         Eeno = 0x1E6, // En_Snowman
 
         // gold skull bonk detector
@@ -5835,7 +5835,7 @@ namespace MMR.Randomizer.GameObjects
         )]
         //[SwitchFlagsPlacement()] // does not appear to have switch flags
         [UnkillableAllVariants]
-        [PlacementWeight(80)]
+        [PlacementWeight(100)]
         SmallSnowball = 0x1F9, // Obj_Snowball2
 
         [FileID(466)]
