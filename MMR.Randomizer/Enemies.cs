@@ -2062,7 +2062,7 @@ namespace MMR.Randomizer
             {
                 #region Object Forcing Debug
                 //////////////////////////////////////////////////////
-                ///////// debugging: force an object (enemy) /////////
+                ///////// debugging: force an object (actor) /////////
                 //////////////////////////////////////////////////////
                 #if DEBUG
 
@@ -2131,7 +2131,7 @@ namespace MMR.Randomizer
                 //if (TestHardSetObject(GameObjects.Scene.GreatBayCoast, ActorEnum.SwimmingZora, ActorEnum.LabFish)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.DekuPalace, ActorEnum.Torch, ActorEnum.BeanSeller)) continue;
 
-                if (TestHardSetObject(GameObjects.Scene.SPOT00, ActorEnum.Evan, ActorEnum.IronKnuckle)) continue;
+                //if (TestHardSetObject(GameObjects.Scene.SPOT00, ActorEnum.Evan, ActorEnum.IronKnuckle)) continue;
                 #endif
                 #endregion
 
