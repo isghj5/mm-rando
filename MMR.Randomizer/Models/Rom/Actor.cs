@@ -851,18 +851,51 @@ namespace MMR.Randomizer.Models.Rom
             return 100; // default percent: 100%
         }
 
-        public void ChangeXRotation(int newRotation)
+        /// <summary>
+        ///  rotation in this game is complicated, actor spawn rotation parameters are shared,
+        ///  the devs thought per degree (int) was good enough, and used the rest of the bits for flags
+        /// </summary>
+        /// <param name="newRotation"></param>
+
+        public void SetXRotation(int newRotation)
         {
             this.Rotation.x = ActorUtils.MergeRotationAndFlags(newRotation, flags: this.Rotation.x);
         }
-        public void ChangeYRotation(int newRotation)
+        public void SetYRotation(int newRotation)
         {
             this.Rotation.y = ActorUtils.MergeRotationAndFlags(newRotation, flags: this.Rotation.y);
         }
-        public void ChangeZRotation(int newRotation)
+        public void SetZRotation(int newRotation)
         {
             this.Rotation.z = ActorUtils.MergeRotationAndFlags(newRotation, flags: this.Rotation.z);
         }
+
+        public void AdjustXRotation(int rotOffset)
+        {
+            this.Rotation.x = ActorUtils.MergeRotationAndFlags((this.GetXRotation() + rotOffset) % 360, flags: this.Rotation.x);
+        }
+        public void AdjustYRotation(int rotOffset)
+        {
+            this.Rotation.y = ActorUtils.MergeRotationAndFlags((this.GetYRotation() + rotOffset) % 360 , flags: this.Rotation.y);
+        }
+        public void AdjustZRotation(int rotOffset)
+        {
+            this.Rotation.z = ActorUtils.MergeRotationAndFlags((this.GetZRotation() + rotOffset) % 360, flags: this.Rotation.z);
+        }
+
+        public short GetXRotation()
+        {
+            return (short)((this.Rotation.x >> 7) & 0x1FF);
+        }
+        public short GetYRotation()
+        {
+            return (short)((this.Rotation.y >> 7) & 0x1FF);
+        }
+        public short GetZRotation()
+        {
+            return (short)((this.Rotation.z >> 7) & 0x1FF);
+        }
+
 
         public int GetRemovalChance()
         {
