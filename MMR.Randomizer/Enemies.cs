@@ -1647,7 +1647,7 @@ namespace MMR.Randomizer
                 if (testActor.CurrentVariantIsType(GameObjects.ActorType.Water) &&
                     testActor.OldVariantIsType(GameObjects.ActorType.WaterTop)) 
                 {
-                    short randomHeight = (short)(10 + _seedRNG.Next(20));
+                    short randomHeight = (short)(10 + thisSceneData.RNG.Next(20));
                     testActor.Position.y -= randomHeight; // always lower flying enemies on ceiling placement, its usually way too high
                     log.AppendLine($" - lowered height of actor [{testActor.Name}] by [{randomHeight}] to lower below water surface");
                     UpdateStrayFairyHeight(testActor);
@@ -1657,7 +1657,7 @@ namespace MMR.Randomizer
                 if (testActor.CurrentVariantIsType(GameObjects.ActorType.Water) &&
                     testActor.OldVariantIsType(GameObjects.ActorType.WaterBottom)) 
                 {
-                    short randomHeight = (short)(10 + _seedRNG.Next(70));
+                    short randomHeight = (short)(10 + thisSceneData.RNG.Next(70));
                     testActor.Position.y += randomHeight; // always lower flying enemies on ceiling placement, its usually way too high
                     log.AppendLine($" - raised height of actor [{testActor.Name}] by [{randomHeight}] to above water bottom");
                     UpdateStrayFairyHeight(testActor);
@@ -1667,7 +1667,7 @@ namespace MMR.Randomizer
                 if (newVariantIsFlying && // chosen variant is flying
                     testActor.OldVariantIsType(GameObjects.ActorType.Ceiling))
                 {
-                    short randomHeight = (short)(50 + (_seedRNG.Next() % 50));
+                    short randomHeight = (short)(50 + (thisSceneData.RNG.Next() % 50));
                     testActor.Position.y -= randomHeight; // always lower flying enemies on ceiling placement, its usually way too high
                     log.AppendLine($" - lowered height of actor [{testActor.Name}] by [{randomHeight}] from ceiling to fly");
                     UpdateStrayFairyHeight(testActor);
@@ -2012,7 +2012,7 @@ namespace MMR.Randomizer
                 if (oshFreeActors.Count > 0)
                 {
                     // if we have at least one free actor that oculd be placed on the ground we should totally make it a arrow pot
-                    var randomOsFreePot = oshFreeActors[_seedRNG.Next(oshFreeActors.Count())];
+                    var randomOsFreePot = oshFreeActors[thisSceneData.RNG.Next(oshFreeActors.Count())];
                     // 741E is vanilla arrow droping pot
                     randomOsFreePot.ChangeActor(ActorEnum.ClayPot, vars: 0x711E, modifyOld: true);
                     log.AppendLine($" ++ Adding extra pot for arrows [{randomOsFreePot.OldName}][{randomOsFreePot.Room}][{randomOsFreePot.RoomActorIndex}] ");
@@ -2443,7 +2443,7 @@ namespace MMR.Randomizer
                         // if the actor is in a kill all enemy room, reduce the chances of boring enemies from showing up here
                         if ((oldActor.MustNotRespawn
                             && !(thisSceneData.Scene.SceneEnum == GameObjects.Scene.WoodfallTemple && oldActor.Room == 9) // dark room exception
-                            && !containsFairyDroppingEnemy) && _seedRNG.Next(100) < 25)
+                            && !containsFairyDroppingEnemy) && thisSceneData.RNG.Next(100) < 25)
                         {
                             newEnemy.RemoveEasyEmemies();
                             if (newEnemy.Variants.Count == 0) // TODO refactor this into the overall flow
