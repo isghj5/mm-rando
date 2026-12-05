@@ -61,7 +61,7 @@ namespace MMR.Randomizer
         public static List<ActorInst> FreeOnlyCandidateList { get; set; } // not worthy by themselves, only if object was already selected
         private static Mutex _LogMutex = new Mutex();
         private static bool ACTORSENABLED;
-        private static Random _seedRNG;
+        private static Random _SharedSeedRNG;
         private static Models.RandomizedResult _randomized; // we can get other settings from this
         private static OutputSettings _outputSettings;
         private static CosmeticSettings _cosmeticSettings;
@@ -744,7 +744,7 @@ namespace MMR.Randomizer
 
             ActorModification.ModifyActors();
 
-            SceneModification.ModifyScenesForEnemizer(_randomized, ACTORSENABLED, _seedRNG, _syncedLog);
+            SceneModification.ModifyScenesForEnemizer(_randomized, ACTORSENABLED, _SharedSeedRNG, _syncedLog);
 
             EnableAllCreditsCutScenes();
 
@@ -929,13 +929,13 @@ namespace MMR.Randomizer
                     // for now I want this manually just for dexihand: rotate forward a touch because its on a wall
                     if (testActor.CurrentVariantIsType(GameObjects.ActorType.Wall))
                     {
-                        testActor.ChangeXRotation(60); // pitch rotation down a bit
+                        testActor.SetXRotation(60); // pitch rotation down a bit
                         continue;
                     }
                     // if dexihand is on ceiling, rotate so its dangling properly
                     if (testActor.CurrentVariantIsType(GameObjects.ActorType.Ceiling))
                     {
-                        testActor.ChangeXRotation(180); // full rotation
+                        testActor.AdjustXRotation(180); // full rotation
                         continue;
                     }
 
@@ -943,19 +943,19 @@ namespace MMR.Randomizer
 
                 if (testActor.ActorEnum == ActorEnum.Cow && testActor.CurrentVariantIsType(GameObjects.ActorType.Ceiling))
                 {
-                    testActor.ChangeXRotation(90);
+                    testActor.SetXRotation(90); // pitch down
                 }
 
                 // rotate darmani grave to face forward, for some reason the actor is rotated 180
                 if (testActor.ChangedToNewActor(ActorEnum.DarmaniGrave))
                 {
-                    testActor.ChangeYRotation((testActor.Rotation.y + 180) % 360);
+                    testActor.AdjustXRotation(180); // spin
                 }
 
                 if (testActor.ActorEnum == ActorEnum.PuzzleBlock)
                 {
-                    testActor.ChangeXRotation(0xF); // dist is 60 * X? we can never pull more than 4 in any direction for some reason
-                    testActor.ChangeZRotation(6); // pullable in all directions
+                    testActor.SetXRotation(0xF); // dist is 60 * X? we can never pull more than 4 in any direction for some reason
+                    testActor.SetZRotation(6); // pullable in all directions
                     // change the flag so they get read as literal
                     testActor.ActorIdFlags |= (0x4000 | 0x2000);
                 }
@@ -1972,16 +1972,16 @@ namespace MMR.Randomizer
                     var targetActor = objSearch[i];
                     if (targetActor.Variants[0] == 0x24B)
                     {
-                        targetActor.ChangeZRotation(0);
+                        targetActor.SetZRotation(0);
                         targetActor.Variants[0] &= ~0x3F; // clear the exit index
                     }
                     else if (targetActor.Variants[0] == 0x20B) {
-                        targetActor.ChangeZRotation(1);
+                        targetActor.SetZRotation(1);
                         targetActor.Variants[0] &= ~0x3F;
                     }
                     else if (targetActor.Variants[0] == 0x2CB)
                     {
-                        targetActor.ChangeZRotation(2);
+                        targetActor.SetZRotation(2);
                         targetActor.Variants[0] &= ~0x3F;
                     }
                     targetActor.ActorIdFlags |= 0x2000; // set flag to not-convert z rotation
@@ -2973,7 +2973,7 @@ namespace MMR.Randomizer
                             randomCompanion.Position.x += (short)(companion.RelativePosition.x * sinYaw);
                             randomCompanion.Position.z += (short)(companion.RelativePosition.z * cosYaw);
 
-                            randomCompanion.ChangeYRotation((mainActorRawYaw + 180) % 360); // inverse of the other actor rotation for now
+                            randomCompanion.SetYRotation((mainActorRawYaw + 180) % 360); // inverse of the other actor rotation for now
                         }
 
                         // error: some rooms change actors layouts, we need to match the spawn flags for moved actors to match
@@ -3543,7 +3543,7 @@ namespace MMR.Randomizer
         {
             /// first enemizer data init, and read data about actors and scenes before itemizer runs
 
-            _seedRNG = new Random(randomized.Seed);
+            _SharedSeedRNG = new Random(randomized.Seed);
             _randomized = randomized;
             _outputSettings = outputSettings;
             _cosmeticSettings = cosmeticSettings;
@@ -3587,7 +3587,7 @@ namespace MMR.Randomizer
                     log.Write("Enemizer version: Isghj's Actorizer Test 103.0\n");
                     log.Write("seed: [ " + seed + " ]\n");
 
-                    ActorInjection.InjectNewActors(_seedRNG, log);
+                    ActorInjection.InjectNewActors(_SharedSeedRNG, log);
                     log.Write(_syncedLog.ToString());
                 }
 

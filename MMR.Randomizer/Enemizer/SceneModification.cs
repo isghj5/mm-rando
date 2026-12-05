@@ -25,22 +25,22 @@ namespace MMR.Randomizer.Enemizer
 
             var movedToFlower = southernswampScene.Maps[0].Actors[6];
             movedToFlower.Position = new vec16(2781, 57, 2390);
-            movedToFlower.ChangeYRotation(45);
+            movedToFlower.SetYRotation(45);
 
             var movedToTree = southernswampScene.Maps[0].Actors[4];
             movedToTree.Position = new vec16(2020, 22, 300); // placement: to the right as you approach witches, next to tree
             // rotation normal to wall behind it, turn to the right 90deg
-            movedToTree.ChangeYRotation(270);
+            movedToTree.SetYRotation(270);
 
             // this actor normally faces the big oct, have them face away from the wall
             var nearSoaringStone = southernswampScene.Maps[0].Actors[44];
-            nearSoaringStone.ChangeYRotation(90);
+            nearSoaringStone.SetYRotation(90);
 
             // witch area babas
             var movedToGrass = southernswampScene.Maps[2].Actors[2];
             movedToGrass.Position = new vec16(2910, 14, -1075); // placement: between the bushes along the wall
             // rotation normal to wall behind it, turn to the left 90deg
-            movedToGrass.ChangeYRotation(90);
+            movedToGrass.SetYRotation(90);
 
             var movedToWaterFall = southernswampScene.Maps[2].Actors[3];
             movedToWaterFall.Position = new vec16(4240, -2, -1270); // placement: near waterfall
@@ -210,19 +210,19 @@ namespace MMR.Randomizer.Enemizer
             dekuPalace.Maps[1].Actors[25].Position.z += 10; // right
 
             // deku bean torches north, rotate 
-            dekuPalace.Maps[1].Actors[25].ChangeYRotation(270);
-            dekuPalace.Maps[1].Actors[26].ChangeYRotation(270);
-            dekuPalace.Maps[1].Actors[27].ChangeYRotation(270);
-            dekuPalace.Maps[1].Actors[28].ChangeYRotation(270);
+            dekuPalace.Maps[1].Actors[25].SetYRotation(270);
+            dekuPalace.Maps[1].Actors[26].SetYRotation(270);
+            dekuPalace.Maps[1].Actors[27].SetYRotation(270);
+            dekuPalace.Maps[1].Actors[28].SetYRotation(270);
             // west side hp torches face... north? turn them to face the player
-            dekuPalace.Maps[2].Actors[33].ChangeYRotation(180);
-            dekuPalace.Maps[2].Actors[34].ChangeYRotation(180);
+            dekuPalace.Maps[2].Actors[33].SetYRotation(180);
+            dekuPalace.Maps[2].Actors[34].SetYRotation(180);
 
             // green rup torches face north as well
-            dekuPalace.Maps[2].Actors[29].ChangeYRotation(270);
-            dekuPalace.Maps[2].Actors[30].ChangeYRotation(270);
-            dekuPalace.Maps[2].Actors[31].ChangeYRotation(270);
-            dekuPalace.Maps[2].Actors[32].ChangeYRotation(270);
+            dekuPalace.Maps[2].Actors[29].SetYRotation(270);
+            dekuPalace.Maps[2].Actors[30].SetYRotation(270);
+            dekuPalace.Maps[2].Actors[31].SetYRotation(270);
+            dekuPalace.Maps[2].Actors[32].SetYRotation(270);
         }
 
         private static void FixTradingPostPosRot()
@@ -231,16 +231,16 @@ namespace MMR.Randomizer.Enemizer
             var tradingPost = RomData.SceneList.Find(scene => scene.File == GameObjects.Scene.TradingPost.FileID());
 
             var firstBush = tradingPost.Maps[0].Actors[2]; // first right bush
-            firstBush.ChangeYRotation(80);
+            firstBush.SetYRotation(80);
 
             var secondBush = tradingPost.Maps[0].Actors[4]; // next to table to fish case
-            secondBush.ChangeYRotation(90);
+            secondBush.SetYRotation(90);
 
             var thirdBush = tradingPost.Maps[0].Actors[5]; // behind table should be facing table
-            thirdBush.ChangeYRotation(210);
+            thirdBush.SetYRotation(210);
 
             var tradingPostPot = tradingPost.Maps[0].Actors[8];
-            tradingPostPot.ChangeYRotation(270); // rotate right toward player away from front wall
+            tradingPostPot.SetYRotation(270); // rotate right toward player away from front wall
         }
 
         public static void FixSwampSpiderHousePosRot()
@@ -251,15 +251,15 @@ namespace MMR.Randomizer.Enemizer
 
             // rotate torches so replacements dont face the wall
             var spiderTorch2 = swampSpiderHouseScene.Maps[3].Actors[2];
-            spiderTorch2.ChangeYRotation(135);
+            spiderTorch2.SetYRotation(135);
             var spidertorch3 = swampSpiderHouseScene.Maps[5].Actors[1];
-            spidertorch3.ChangeYRotation( 180 - 45);
+            spidertorch3.SetYRotation( 180 - 45);
             var spidertorch4 = swampSpiderHouseScene.Maps[5].Actors[4];
-            spidertorch4.ChangeYRotation(180 - 45);
+            spidertorch4.SetYRotation(180 - 45);
             var spidertorch5 = swampSpiderHouseScene.Maps[5].Actors[2];
-            spidertorch5.ChangeYRotation(45);
+            spidertorch5.SetYRotation(45);
             var spidertorch6 = swampSpiderHouseScene.Maps[5].Actors[3];
-            spidertorch6.ChangeYRotation(180 + 90 + 45);
+            spidertorch6.SetYRotation(180 + 90 + 45);
 
         }
 
@@ -369,26 +369,26 @@ namespace MMR.Randomizer.Enemizer
                 var curiosityShop = RomData.SceneList.Find(scene => scene.File == GameObjects.Scene.CuriosityShop.FileID());
                 var sutari = curiosityShop.Maps[0].Actors[1];
                 sutari.Position = new vec16(51, 3, -17); // move over to the side of the talking grate
-                sutari.ChangeYRotation(90 + 15);
+                sutari.SetYRotation(90 + 15);
 
                 // laundrypool wooden box is facing into the wall
                 var laundrypoolScene = RomData.SceneList.Find(scene => scene.File == GameObjects.Scene.LaundryPool.FileID());
                 var woodenBox = laundrypoolScene.Maps[0].Actors[7];
-                woodenBox.ChangeYRotation(180);
+                woodenBox.SetYRotation(180);
 
                 var mayorsResitenceScene = RomData.SceneList.Find(scene => scene.File == GameObjects.Scene.MayorsResidence.FileID());
                 var gormanInResidence = mayorsResitenceScene.Maps[0].Actors[1];
                 gormanInResidence.Position = new vec16(77, 15, 148);
-                gormanInResidence.ChangeYRotation(180 + 90);
+                gormanInResidence.SetYRotation(180 + 90);
 
                 // this one is facing the door which is odd, turn to face madam
                 gormanInResidence = mayorsResitenceScene.Maps[2].Actors[1];
-                gormanInResidence.ChangeYRotation(180 + 90);
+                gormanInResidence.SetYRotation(180 + 90);
 
                 // bombers hideout torch is facing a funny way
                 var bombersHideoutScene = RomData.SceneList.Find(scene => scene.File == GameObjects.Scene.AstralObservatory.FileID());
                 var blastWallTorch = bombersHideoutScene.Maps[0].Actors[15];
-                blastWallTorch.ChangeYRotation(270); // face the bombable wall
+                blastWallTorch.SetYRotation(270); // face the bombable wall
                 // and move a bit away from the far wall
                 blastWallTorch.Position.z -= 40;
 
@@ -408,17 +408,17 @@ namespace MMR.Randomizer.Enemizer
                 // in blacksmith building, there are two pots that need to be rotated
                 var mountainSmithyScene = RomData.SceneList.Find(scene => scene.File == GameObjects.Scene.MountainSmithy.FileID());
                 var leftSmithyPot = mountainSmithyScene.Maps[0].Actors[4];
-                leftSmithyPot.ChangeYRotation(180);
+                leftSmithyPot.SetYRotation(180);
                 var rightSmithyPot = mountainSmithyScene.Maps[0].Actors[8];
-                rightSmithyPot.ChangeYRotation(180);
+                rightSmithyPot.SetYRotation(180);
                 rightSmithyPot.Position.x = -70;
                 rightSmithyPot.Position.z = 288;
 
                 var mountainVillageScene = RomData.SceneList.Find(scene => scene.File == GameObjects.Scene.MountainVillage.FileID());
                 var leftMountainVillagePot = mountainVillageScene.Maps[0].Actors[35];
-                leftMountainVillagePot.ChangeYRotation(270);
+                leftMountainVillagePot.SetYRotation(270);
                 var rightMountainPot = mountainVillageScene.Maps[0].Actors[36];
-                rightMountainPot.ChangeYRotation(270);
+                rightMountainPot.SetYRotation(270);
 
 
                 // there is a mushroom spawn at the base of the tree in road to swamp, move it to the south side of the tree
@@ -434,7 +434,7 @@ namespace MMR.Randomizer.Enemizer
 
                 var sttScene = RomData.SceneList.Find(scene => scene.File == GameObjects.Scene.StoneTowerTemple.FileID());
                 var sttBeamos = sttScene.Maps[1].Actors[11];
-                sttBeamos.ChangeYRotation(0); // its naturally rotated to face the block, which can cause long actors to clip into the chest
+                sttBeamos.SetYRotation(0); // its naturally rotated to face the block, which can cause long actors to clip into the chest
             }
         }
 
@@ -452,7 +452,7 @@ namespace MMR.Randomizer.Enemizer
             // this shit does nothing because something funky is going on, the rotation is not what it is in vanilla and its being ignored????
             var westClocktownScene = RomData.SceneList.Find(scene => scene.File == GameObjects.Scene.WestClockTown.FileID());
             var curiosityshopSign = westClocktownScene.Maps[0].Actors[22];
-            curiosityshopSign.ChangeYRotation(180 - 27);
+            curiosityshopSign.SetYRotation(180 - 27);
             ActorUtils.ClearActorRotationRestrictions(curiosityshopSign);
             var tradingpostSign = westClocktownScene.Maps[0].Actors[9];
             tradingpostSign.Rotation.y = ActorUtils.MergeRotationAndFlags(180 - 45, flags: tradingpostSign.Rotation.y);
@@ -505,23 +505,23 @@ namespace MMR.Randomizer.Enemizer
             ActorUtils.ClearActorRotationRestrictions(basketSpot);
 
             var archerySign = eastClockTownScene.Maps[0].Actors[24];
-            archerySign.ChangeYRotation(270 - 45);
-            archerySign.ChangeXRotation(0);
+            archerySign.SetYRotation(270 - 45);
+            archerySign.SetXRotation(0);
             ActorUtils.ClearActorRotationRestrictions(archerySign);
 
             var soldierSign = eastClockTownScene.Maps[0].Actors[21];
-            soldierSign.ChangeYRotation(270);
+            soldierSign.SetYRotation(270);
             ActorUtils.FlattenPitchRoll(soldierSign);
             ActorUtils.ClearActorRotationRestrictions(soldierSign);
 
             var southclocktownScene = RomData.SceneList.Find(scene => scene.File == GameObjects.Scene.SouthClockTown.FileID());
             var recruitmentPoster = southclocktownScene.Maps[0].Actors[9];
-            recruitmentPoster.ChangeYRotation(270);
+            recruitmentPoster.SetYRotation(270);
             ActorUtils.FlattenPitchRoll(recruitmentPoster);
             ActorUtils.ClearActorRotationRestrictions(recruitmentPoster);
 
             var bankPoster = southclocktownScene.Maps[0].Actors[10];
-            bankPoster.ChangeYRotation(90);
+            bankPoster.SetYRotation(90);
             ActorUtils.FlattenPitchRoll(bankPoster);
             ActorUtils.ClearActorRotationRestrictions(bankPoster);
         }
@@ -1089,7 +1089,7 @@ namespace MMR.Randomizer.Enemizer
             linkTheGoro.ChangeActor(GameObjects.Actor.DekuBaba, vars: 0, modifyOld: true);
             linkTheGoro.OldName = "LinkTheGoro(Intro)";
             linkTheGoro.Position = new vec16(196, 0, 106); // even in the intro cutscene he spawns behind the door....
-            linkTheGoro.ChangeYRotation(270);
+            linkTheGoro.SetYRotation(270);
             stockpotInnScene.Maps[5].Objects[1] = GameObjects.Actor.DekuBaba.ObjectIndex();
             ActorUtils.SetActorSpawnTimeFlags(linkTheGoro);
 
@@ -1634,7 +1634,7 @@ namespace MMR.Randomizer.Enemizer
             newHMS.ChangeActor(GameObjects.Actor.HappyMaskSalesman, vars: 3, modifyOld: true);
             newHMS.OldName = "HappyMaskSalesmanClone";
             newHMS.Position = new vec16(643, -165, 2855); // moved to where HMS stands when talking about saying farewell
-            newHMS.ChangeYRotation(45);
+            newHMS.SetYRotation(45);
         }
 
         private static void AddGrottoVariety(Random rng)
@@ -1852,7 +1852,7 @@ namespace MMR.Randomizer.Enemizer
                 //doggyRaceScene.Maps[0].Objects[4] for now we dont need to change the tree object, just change the bugs to tree
                 var troublesomeBugs = doggyRaceScene.Maps[0].Actors[3];
                 troublesomeBugs.ChangeActor(GameObjects.Actor.Treee, vars: 0xF, modifyOld: true);
-                troublesomeBugs.ChangeYRotation(90 + 45);
+                troublesomeBugs.SetYRotation(90 + 45);
                 troublesomeBugs.OldName = "BugsInTheBack";
                 // while Im here, might as well move the second soil actor (bean) to the side a bit
                 var secondBean = doggyRaceScene.Maps[0].Actors[7];
@@ -2543,7 +2543,7 @@ namespace MMR.Randomizer.Enemizer
             var towelLeever = greatbaycoastScene.Maps[0].Actors[138]; // standing very close to another in an area the player wouldnt notice the extra density
             ActorUtils.SetActorSpawnTimeFlags(towelLeever); // by default, this one is night only
             ActorUtils.FlattenPitchRoll(towelLeever);
-            towelLeever.ChangeYRotation(270);
+            towelLeever.SetYRotation(270);
             towelLeever.Position = new vec16(-18, 80, 3734); // moved to center towel
             towelLeever.ChangeActor(GameObjects.Actor.Leever, vars: 0xFF, modifyOld: true);
 
@@ -2551,7 +2551,7 @@ namespace MMR.Randomizer.Enemizer
             towel2LikeLike.Position = new vec16(-79, 82, 3975);
             ActorUtils.FlattenPitchRoll(towel2LikeLike); // uses crazy things
             ActorUtils.SetActorSpawnTimeFlags(towel2LikeLike);
-            towel2LikeLike.ChangeYRotation(270);
+            towel2LikeLike.SetYRotation(270);
             towel2LikeLike.ChangeActor(GameObjects.Actor.LikeLike, 3, modifyOld: true);
 
             var extraKayakRearActor = greatbaycoastScene.Maps[0].Actors[149];
@@ -2559,7 +2559,7 @@ namespace MMR.Randomizer.Enemizer
             extraKayakRearActor.OldName = "KayakReeba";
             extraKayakRearActor.Position = new vec16(-101, 103, 4900); // kayak 1 rear
             ActorUtils.FlattenPitchRoll(extraKayakRearActor); // uses crazy things
-            extraKayakRearActor.ChangeYRotation(270);
+            extraKayakRearActor.SetYRotation(270);
             ActorUtils.SetActorSpawnTimeFlags(extraKayakRearActor);
 
             var extraKayakRearActor2 = greatbaycoastScene.Maps[0].Actors[145];
@@ -2567,13 +2567,13 @@ namespace MMR.Randomizer.Enemizer
             extraKayakRearActor2.OldName = "KayakReeba";
             extraKayakRearActor2.Position = new vec16(-185, 93, 4900); // kayak 1 front
             ActorUtils.FlattenPitchRoll(extraKayakRearActor2); // uses crazy things
-            extraKayakRearActor2.ChangeYRotation(270);
+            extraKayakRearActor2.SetYRotation(270);
             ActorUtils.SetActorSpawnTimeFlags(extraKayakRearActor2);
 
             var extraBeachLeever1 = greatbaycoastScene.Maps[0].Actors[146];
             extraBeachLeever1.Position = new vec16(-521, 30, 3094);
             ActorUtils.FlattenPitchRoll(extraBeachLeever1); // uses crazy things
-            extraBeachLeever1.ChangeYRotation(270);
+            extraBeachLeever1.SetYRotation(270);
             ActorUtils.SetActorSpawnTimeFlags(extraBeachLeever1);
             extraBeachLeever1.ChangeActor(GameObjects.Actor.Leever, vars: 0xFF, modifyOld: true);
             //extraBeachLeever1.OldName = "Leaver";
@@ -2684,7 +2684,7 @@ namespace MMR.Randomizer.Enemizer
             if (milkroadPointedSign.ActorEnum != GameObjects.Actor.PointedSign)
             {
                 // vanilla angle faces the wall, which is especially bad if its a grotto it locks the player by facing them into wall they fall back in
-                milkroadPointedSign.ChangeYRotation(180 - 15);
+                milkroadPointedSign.SetYRotation(180 - 15);
             }
             SceneUtils.UpdateScene(milkroadScene);
 
@@ -2872,12 +2872,12 @@ namespace MMR.Randomizer.Enemizer
                 SceneUtils.UpdateScene(roadToMountainsScene);
 
                 var stockpotInnScene = RomData.SceneList.Find(scene => scene.File == GameObjects.Scene.StockPotInn.FileID());
-                stockpotInnScene.Maps[4].Actors[4].ChangeYRotation(270); // mushroom was facing the right wall
+                stockpotInnScene.Maps[4].Actors[4].SetYRotation(270); // mushroom was facing the right wall
                 var mailmanActor = stockpotInnScene.Maps[0].Actors[22];
                 if (mailmanActor.ActorEnum != GameObjects.Actor.PostMan && !mailmanActor.previouslyMovedCompanion)
                 {
                     mailmanActor.Position = new vec16(185, 0, 107); // moved in front of anju, surely that wont be a problem
-                    mailmanActor.ChangeYRotation(270); // turn to face left towards anju
+                    mailmanActor.SetYRotation(270); // turn to face left towards anju
                 }
                 SceneUtils.UpdateScene(stockpotInnScene);
 
@@ -2887,7 +2887,7 @@ namespace MMR.Randomizer.Enemizer
                 {
                     oshSeth.Position.x = -113;
                     oshSeth.Position.z = 325;
-                    oshSeth.ChangeYRotation(45);
+                    oshSeth.SetYRotation(45);
                 }
                 SceneUtils.UpdateScene(oceanspiderhouseScene);
 
@@ -2970,7 +2970,7 @@ namespace MMR.Randomizer.Enemizer
             {
                 var stationaryScrub = southclocktownScene.Maps[0].Actors[0];
                 stationaryScrub.Position = new vec16(-629, 0, -348);
-                stationaryScrub.ChangeYRotation(270);
+                stationaryScrub.SetYRotation(270);
             }
         }
 
@@ -3002,16 +3002,16 @@ namespace MMR.Randomizer.Enemizer
                     if (actor.Variants[0] == 0xFFFF) // encount swap
                     {
                         actor.ChangeActor(GameObjects.Actor.En_Encount1, vars: 0x105E);
-                        actor.ChangeXRotation(0x38); // x rotation is the rate at which they re-spawn, 0x28 is the fast one near the cape, 0x6Xsomething other places
-                        actor.ChangeYRotation((nextDropId - 1));    // y rotation is item drop pool index
-                        actor.ChangeZRotation(0x32); // z rotation is agro range, cape is 0x32
+                        actor.SetXRotation(0x38); // x rotation is the rate at which they re-spawn, 0x28 is the fast one near the cape, 0x6Xsomething other places
+                        actor.SetYRotation((nextDropId - 1));    // y rotation is item drop pool index
+                        actor.SetZRotation(0x32); // z rotation is agro range, cape is 0x32
 
                     }
                     else
                     {
                         // z rotation for non encount types (PR2 type 2) is drop table
                         // reminder, its (z-rot -1) to get index, as zero is ignore case
-                        actor.ChangeZRotation(nextDropId - 1);
+                        actor.SetZRotation(nextDropId - 1);
                     }
 
                     // in order for an actor to get the rotation raw, instead of converted, we need to set a flag for each parameter
@@ -3097,12 +3097,12 @@ namespace MMR.Randomizer.Enemizer
             if (lpBell.ActorEnum != GameObjects.Actor.LaundryPoolBell)
             {
                 lpBellTalkSpot.Position = new vec16(-1961, -56, 627);
-                lpBellTalkSpot.ChangeYRotation(180);
+                lpBellTalkSpot.SetYRotation(180);
             }
             else
             {
                 // change rotation to match bell at least
-                lpBellTalkSpot.ChangeYRotation(90); // zero faces into the near wall
+                lpBellTalkSpot.SetYRotation(90); // zero faces into the near wall
             }
             SceneUtils.UpdateScene(laundryPoolScene);
         }
@@ -3255,7 +3255,7 @@ namespace MMR.Randomizer.Enemizer
                             break;
                     }
 
-                    actor.ChangeZRotation(newRotation);
+                    actor.SetZRotation(newRotation);
                     actor.ActorIdFlags |= 0x2000; // do not convert Z rotation into 360 angle, leave alone to use as parameter
                 }
             }

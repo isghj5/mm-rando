@@ -182,6 +182,8 @@ namespace MMR.Randomizer.Utils
             return (short) (((rotation & 0x1FF) << 7) | (flags & 0x7F));
         }
 
+
+
         public static void SetActorSpawnTimeFlags(Actor actor, ushort flags = 0x3FF)
         {
             /// the spawn flags, determining when an actor spawns day/night for days 0-4 (zeroth day and fourth day are mostly unused except for glitches)
@@ -276,13 +278,13 @@ namespace MMR.Randomizer.Utils
             // Y X Z
             if (storage == SwitchFlagStorage.XRotation)
             {
-                actor.ChangeXRotation(switchFlags);
+                actor.SetXRotation(switchFlags);
                 actor.ActorIdFlags |= 0x4000; // dont convert x rotation, it's a parameter
                 return;
             }
             if (storage == SwitchFlagStorage.ZRotation)
             {
-                actor.ChangeZRotation(switchFlags);
+                actor.SetZRotation(switchFlags);
                 actor.ActorIdFlags |= 0x2000; // dont convert z rotation, it's a parameter
                 return;
             }
