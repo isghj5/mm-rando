@@ -279,7 +279,7 @@ namespace MMR.Randomizer
 
                         FixActorLastSecond(targetActor, targetActor.OldActorEnum, mapIndex, actorIndex);
                         targetActor.Variants.AddRange(tallGrassFieldObjectVariants);
-                        targetActor.SortedVariants[(int)GameObjects.ActorType.Ground] = targetActor.Variants; // have to update the types for variant compatiblity later
+                        targetActor.SortedVariants[(int)GameObjects.ActorType.Ground - 1] = targetActor.Variants.ToList(); // have to update the types for variant compatiblity later
                         return true;
                     }
                     else
@@ -307,7 +307,7 @@ namespace MMR.Randomizer
 
                         FixActorLastSecond(targetActor, targetActor.OldActorEnum, mapIndex, actorIndex);
                         targetActor.Variants.AddRange(clayPotDungeonVariants);
-                        targetActor.SortedVariants[(int)GameObjects.ActorType.Ground] = targetActor.Variants; // have to update the types for variant compatiblity later
+                        targetActor.SortedVariants[(int)GameObjects.ActorType.Ground - 1] = targetActor.Variants.ToList(); // have to update the types for variant compatiblity later
                         return true;
                     }
                     else
@@ -2694,7 +2694,7 @@ namespace MMR.Randomizer
                 var newDungeonOnlyPot = new ActorInst(ActorEnum.ClayPot);
                 // todo trim variants
                 newDungeonOnlyPot.SetVariants(clayPotDungeonVariants.ToList());
-                newDungeonOnlyPot.SortedVariants[(int)GameObjects.ActorType.Ground] = newDungeonOnlyPot.Variants;
+                newDungeonOnlyPot.SortedVariants[(int)GameObjects.ActorType.Ground - 1] = newDungeonOnlyPot.Variants.ToList();
 
                 sceneFreeActors.Add(newDungeonOnlyPot);
             }
