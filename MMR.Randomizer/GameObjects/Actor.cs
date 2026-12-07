@@ -1652,16 +1652,18 @@ namespace MMR.Randomizer.GameObjects
             Item.CollectableOceansideSpiderHouseEntrancePot1, Item.CollectableOceansideSpiderHouseEntrancePot2, Item.CollectableOceansideSpiderHouseEntrancePot3,
             Item.CollectableOceansideSpiderHouseMainRoomPot1, Item.CollectableOceansideSpiderHouseMainRoomPot2,
             Item.CollectableOceansideSpiderHouseMaskRoomPot1, Item.CollectableOceansideSpiderHouseMaskRoomPot2)] */
-        // these are dungeon object, we can specify per variant
-        [CheckRestricted(Scene.PiratesFortressRooms, variant: ActorConst.ANY_VARIANT,
-            Item.CollectablePiratesFortressInterior100RupeeEggRoomPot1,
-            Item.CollectablePiratesFortressInteriorCellRoomWithPieceOfHeartPot1,
-            Item.CollectablePiratesFortressInteriorTwinBarrelEggRoomPot1,
-            Item.CollectablePiratesFortressInteriorTelescopeRoomPot1, Item.CollectablePiratesFortressInteriorTelescopeRoomPot2,
-            Item.CollectablePiratesFortressInteriorWaterCurrentRoomPot1,
-            Item.CollectablePiratesFortressInteriorBarrelRoomEggPot1, Item.CollectablePiratesFortressInteriorBarrelRoomEggPot2,
-            Item.CollectablePiratesFortressInteriorHookshotRoomPot1, Item.CollectablePiratesFortressInteriorHookshotRoomPot2
-        )]
+        // PiratesFortressRooms (sewer) is dangeon_keep, no object requirement
+        // Unlisted variants (0x1203, 0x400B, 0x420A, 0x440B, 0x480B, 0x4E0B) carry no check
+        [CheckRestricted(Scene.PiratesFortressRooms, variant: 0x101F, Item.CollectablePiratesFortressInteriorCellRoomWithPieceOfHeartPot1)]
+        [CheckRestricted(Scene.PiratesFortressRooms, variant: 0x4602, Item.CollectablePiratesFortressInteriorBarrelRoomEggPot2)]
+        [CheckRestricted(Scene.PiratesFortressRooms, variant: 0x4A1E, Item.CollectablePiratesFortressInteriorWaterCurrentRoomPot1)]
+        [CheckRestricted(Scene.PiratesFortressRooms, variant: 0x5013, Item.CollectablePiratesFortressInteriorTelescopeRoomPot2)]
+        [CheckRestricted(Scene.PiratesFortressRooms, variant: 0x521F, Item.CollectablePiratesFortressInteriorTwinBarrelEggRoomPot1)]
+        [CheckRestricted(Scene.PiratesFortressRooms, variant: 0x541E, Item.CollectablePiratesFortressInterior100RupeeEggRoomPot1)]
+        [CheckRestricted(Scene.PiratesFortressRooms, variant: 0x561E, Item.CollectablePiratesFortressInteriorBarrelRoomEggPot1)]
+        [CheckRestricted(Scene.PiratesFortressRooms, variant: 0x581E, Item.CollectablePiratesFortressInteriorTelescopeRoomPot1)]
+        [CheckRestricted(Scene.PiratesFortressRooms, variant: 0x5A1E, Item.CollectablePiratesFortressInteriorHookshotRoomPot1)]
+        [CheckRestricted(Scene.PiratesFortressRooms, variant: 0x5C1E, Item.CollectablePiratesFortressInteriorHookshotRoomPot2)]
         [CheckRestricted(Scene.PinnacleRock, variant: ActorConst.ANY_VARIANT,
             Item.CollectablePinnacleRockPot1, Item.CollectablePinnacleRockPot2, Item.CollectablePinnacleRockPot3, Item.CollectablePinnacleRockPot4)]
         [CheckRestricted(Scene.ZoraCape, variant: ActorConst.ANY_VARIANT, Item.CollectableZoraCapeJarGame1,
