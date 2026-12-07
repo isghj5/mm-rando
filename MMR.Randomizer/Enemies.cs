@@ -2004,18 +2004,29 @@ namespace MMR.Randomizer
         {
             /// someone is complaining about never not having enough arrows
 
-            if (thisSceneData.Scene.SceneEnum == GameObjects.Scene.OceanSpiderHouse)
+            var possibleLocationsForFreePot = new List<GameObjects.Scene>
+            {
+                GameObjects.Scene.OceanSpiderHouse,
+                GameObjects.Scene.SwampSpiderHouse,
+                GameObjects.Scene.BeneathTheWell,
+                GameObjects.Scene.WoodfallTemple,
+                GameObjects.Scene.SnowheadTemple,
+                GameObjects.Scene.GreatBayTemple,
+                GameObjects.Scene.StoneTowerTemple,
+            };
+
+            if (possibleLocationsForFreePot.Contains(thisSceneData.Scene.SceneEnum) && thisSceneData.RNG.Next(100) < 90)
             {
                 var emptyActors = thisSceneData.Actors.FindAll(act => act.ActorEnum == ActorEnum.Empty);
                 // issue: Oldvariant type fails for clay pots here because they are _dungeon pots_ which are in a different list and never got merged
-                var oshFreeActors = emptyActors.FindAll(act =>  act.OldActorEnum == ActorEnum.ClayPot || act.OldVariantIsType(GameObjects.ActorType.Ground));
+                var oshFreeActors = emptyActors.FindAll(act =>  act.ActorEnum == ActorEnum.ClayPot || act.OldVariantIsType(GameObjects.ActorType.Ground));
                 if (oshFreeActors.Count > 0)
                 {
                     // if we have at least one free actor that oculd be placed on the ground we should totally make it a arrow pot
                     var randomOsFreePot = oshFreeActors[thisSceneData.RNG.Next(oshFreeActors.Count())];
-                    // 741E is vanilla arrow droping pot
-                    randomOsFreePot.ChangeActor(ActorEnum.ClayPot, vars: 0x711E, modifyOld: true);
-                    log.AppendLine($" ++ Adding extra pot for arrows [{randomOsFreePot.OldName}][{randomOsFreePot.Room}][{randomOsFreePot.RoomActorIndex}] ");
+                    // 741E is vanilla arrow droping pot in the OSH, we want one without flags
+                    randomOsFreePot.ChangeActor(ActorEnum.ClayPot, vars: 0x1E, modifyOld: true);
+                    log.AppendLine($" ++ Adding extra pot for arrows [{randomOsFreePot.Name}][{randomOsFreePot.Room}][{randomOsFreePot.RoomActorIndex}] ");
                 }
 
             }
