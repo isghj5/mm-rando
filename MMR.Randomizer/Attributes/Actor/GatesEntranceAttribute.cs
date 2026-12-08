@@ -13,7 +13,7 @@ namespace MMR.Randomizer.Attributes.Actor
         public GameObjects.Item Entrance { get; }
         public int ActorVariant { get; }
 
-        public GatesEntranceAttribute(GameObjects.Item entrance, int variant = -1)
+        public GatesEntranceAttribute(GameObjects.Item entrance, int variant = GameObjects.ActorConst.ANY_VARIANT)
         {
             Entrance = entrance;
             ActorVariant = variant;

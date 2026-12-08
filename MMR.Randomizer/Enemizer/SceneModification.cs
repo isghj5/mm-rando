@@ -2252,13 +2252,13 @@ namespace MMR.Randomizer.Enemizer
                 dyYosei.ChangeActor(coinTossResultActor.actor, vars: coinTossResultActor.vars, modifyOld: true);
                 dyYosei.OldName = fairyName;
                 dyYosei.Position = pos1;
-                dyYosei.Rotation.y = ActorUtils.MergeRotationAndFlags(90, flags: dyYosei.Rotation.y); // turn to face right
+                dyYosei.SetYRotation(90); // turn to face right
 
                 var elfgroup = map.Actors[actorIndex2]; // placed to the right
                 elfgroup.ChangeActor(coinTossResultActor.actor, vars: coinTossResultActor.vars, modifyOld: true);
                 elfgroup.OldName = fairyName + "Cloud";
                 elfgroup.Position = pos2;
-                elfgroup.Rotation.y = ActorUtils.MergeRotationAndFlags(270, flags: dyYosei.Rotation.y); // turn to face left
+                elfgroup.SetYRotation(270); // turn to face left
                 ActorUtils.FlattenPitchRoll(elfgroup);
 
                 if (actorIndex3 != -1) // there isnt always a talk spot to randomize, only in ikana and town

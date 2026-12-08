@@ -520,6 +520,8 @@ namespace MMR.Randomizer
             {
                 foreach (var gate in gatesEntranceAttr)
                 {
+                    if (gate.ActorVariant != GameObjects.ActorConst.ANY_VARIANT && gate.ActorVariant != variant)
+                        continue; // this gate guards a specific variant, not the one being tested
                     var (blockingItem, destination) = JunkDetection.FirstNonJunkItemInEntrance(gate.Entrance);
                     if (blockingItem != null)
                     {
