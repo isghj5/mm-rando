@@ -2050,8 +2050,9 @@ namespace MMR.Randomizer.GameObjects
             0x0401, 0x0504, // inverted stone tower
             0x0506, 0x070C, 0x060F // termina field
         )]
-        [AlignedCompanionActor(GoldSkulltula, CompanionAlignment.OnTop, ourVariant: -1,
-            variant: 0xFF53, 0x55B, 0x637, 0xFF07, 0x113, 0x21B, 0x91F, 0xFF56, 0xFF62, 0xFF76, 0xFF03, 0x909, 0xB0C, 0xC0F)]
+        // TODO come back to this, some of the spiders are pathing, we want to avoid this and we want matching spiders
+        //[AlignedCompanionActor(GoldSkulltula, CompanionAlignment.OnTop, ourVariant: -1,
+        //    variant: 0xFF53, 0xFF07, 0x21B, 0xFF56, 0xFF62, 0xFF76, 0xFF03)]
         //[ForbidFromScene(Scene.SwampSpiderHouse )] // dont want to mess with this by accident until I know it has proper logic
         [PlacementWeight(45)]
         SoftSoilAndBeans = 0x91, // Obj_Bean
