@@ -7763,9 +7763,22 @@ namespace MMR.Randomizer.GameObjects
         [GroundVariants(0x60)] // actor is on ground, ceiling must be hardcoded
         [SwitchFlagsPlacement(size: 0x7F, shift: 0)]
         HotCheckeredCeiling = 0x28E, // Bg_Iknin_Susceil
-        
+
+        [ActorizerEnabled]
         [FileID(614)]
         [ObjectListIndex(Object.Bsb)]
+        [CheckRestricted(Item.MaskCaptainHat)]
+        // params: 0x7F is switch flags
+        // 0xF80 is path, and max path value is instant kill
+        // vanilla variant is A
+        [PathingVariants(0xA)]
+        // water bottom
+        [OnlyOneActorPerRoom]
+        [PathingTypeVarsPlacement(mask: 0x1F, shift: 7)]
+        [SwitchFlagsPlacement(size: 0x7F, shift: 0)]
+        [BlockingVariantsAll] // big horizontally
+        [RemovalChance(25)] // maybe weird, lets ask the community
+        [UnkillableAllVariants]
         CptKeeta = 0x28F, // En_Bsb
 
         [ActorizerEnabled]
