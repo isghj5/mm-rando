@@ -7087,10 +7087,11 @@ namespace MMR.Randomizer.GameObjects
         [SwitchFlagsPlacement(SwitchTrigger.Death, size: 0x7F, shift: 0)]
         [BlockingVariantsAll]
         [UnkillableAllVariants]
-        [RemovalChance(3)]
+        //[RemovalChance(3)] // removes Object.HakaObj which is needed for more, if you want to remove this it needs to be swapped earlier
         [PlacementWeight(10)]
         Bg_Haka_Bombwall = 0x258, // Bg_Haka_Bombwall
-        
+
+        // todo can we place this?
         [FileID(560)]
         [ObjectListIndex(Object.HakaObj)]
         FlatsTomb = 0x259, // Bg_Haka_Tomb
