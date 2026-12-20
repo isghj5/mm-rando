@@ -521,6 +521,7 @@ namespace MMR.Randomizer.GameObjects
         [EnemizerSceneBlockSensitive(Actor.Torch, -1)] // can block bean grotto
         //[EnemizerSceneBlockSensitive(Actor.Monkey, -1)] // giant ice block, unused stone stuff at least
         [EnemizerSceneBlockSensitive(Actor.MadShrub, -1)]
+        [EnemizerSceneBlockSensitive(Actor.SquareSign, -1)]
         DekuPalace = 0x28,
 
         [FileID(1308)]
