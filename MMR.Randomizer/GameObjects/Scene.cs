@@ -365,6 +365,7 @@ namespace MMR.Randomizer.GameObjects
 
         [FileID(1241)]
         [SceneInternalId(0x21)]
+        [DynaHeadroom(24,24)] // untested, hard to determine
         // 11 dinofos room, 6/12 wizrobe
         [ClearEnemyPuzzleRooms(1, 2, 5, 6, 9, 12)] // 1:wolfos room, 2: east freezard, 5: north freezard, 6: wizr1, 9:chu room, 12: bk wizrob
         //[EnemizerSceneEnemyReplacementBlock(originalEnemy: Actor.Wolfos, // can cover a switch, don't allow problem actors
@@ -935,6 +936,8 @@ namespace MMR.Randomizer.GameObjects
 
         [FileID(1421)]
         [SceneInternalId(0x52)]
+        // going concervative here, dyna could be weird with lots of spawns, dyna can interfere with blocking
+        [DynaHeadroom(24,24)] // crash in room 2 where room 1 had 340/230
         [EnemizerSceneBlockSensitive(Actor.MadShrub, -1)]
         DekuShrine = 0x4F,
 
