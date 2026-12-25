@@ -365,36 +365,41 @@ Models_DrawDekuScrubPlaygroundRupee_Hook:
     addiu   sp, sp, 0x20
 
 Models_DrawKeatonMask_Hook:
-    addiu   sp, sp, -0x10
-    sw      ra, 0x0004 (sp)
+    ; Frame must be >= 0x20: callees save a0/a1 at sp+0x18/sp+0x1C
+    ; relative to their frame, i.e. hook_sp+0/+4. A -0x10 frame
+    ; with ra at +4 lets the callee's a1 save overwrite the saved ra.
+    addiu   sp, sp, -0x20
+    sw      ra, 0x0018 (sp)
     or      a0, s1, r0
     jal     Models_DrawKeatonMask
     or      a1, s0, r0
 
-    lw      ra, 0x0004 (sp)
-    addiu   sp, sp, 0x10
+    lw      ra, 0x0018 (sp)
+    addiu   sp, sp, 0x20
 
     lb      t4, 0x05dc (s0) ;; displaced code
     jr      ra
     lw      t5, 0x0060 (sp) ;; displaced code
 
 Models_DrawEnSshMaskOfTruth_Hook:
-    addiu   sp, sp, -0x10
-    sw      ra, 0x0004 (sp)
+    ; See Models_DrawKeatonMask_Hook: -0x20 frame, ra at +0x18.
+    addiu   sp, sp, -0x20
+    sw      ra, 0x0018 (sp)
     jal     Models_DrawEnSshMaskOfTruth
     nop
-    lw      ra, 0x0004 (sp)
-    addiu   sp, sp, 0x10
+    lw      ra, 0x0018 (sp)
+    addiu   sp, sp, 0x20
     jr      ra
     lw      s0, 0x0020 (sp)
 
 Models_SetEnInMatrix_Hook:
-    addiu   sp, sp, -0x10
-    sw      ra, 0x0004 (sp)
+    ; See Models_DrawKeatonMask_Hook: -0x20 frame, ra at +0x18.
+    addiu   sp, sp, -0x20
+    sw      ra, 0x0018 (sp)
     jal     z2_CopyFromMatrixStackTop
     nop
-    lw      ra, 0x0004 (sp)
-    addiu   sp, sp, 0x10
+    lw      ra, 0x0018 (sp)
+    addiu   sp, sp, 0x20
     jr      ra
     or      a0, a3, r0
 
