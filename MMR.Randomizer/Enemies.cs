@@ -2122,7 +2122,7 @@ namespace MMR.Randomizer
 
                 // bug: if the main actor is set to never spawn, and you use this for a new injected actor, the main actor will be added to the list
 
-                if (TestHardSetObject(GameObjects.Scene.TerminaField, ActorEnum.Leever, ActorEnum.AnjusGrandmaCredits)) continue;
+                // if (TestHardSetObject(GameObjects.Scene.TerminaField, ActorEnum.Leever, ActorEnum.AnjusGrandmaCredits)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.SouthClockTown, ActorEnum.BuisnessScrub, ActorEnum.BeanSeller)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.Grottos, ActorEnum.SoftSoilAndBeans, ActorEnum.PunchableStoneTowerPillars)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.Grottos, ActorEnum.Dodongo, ActorEnum.Stalchild)) continue;

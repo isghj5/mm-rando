@@ -25,6 +25,25 @@
 #define GlobalContextAddr                0x803E6B20 // Todo: Remove.
 #define SequenceContextAddr              0x802050D0
 
+// Crash-recovery data addresses (raw addresses; see CrashRecovery.h).
+#define osActiveQueue                    0x80097E1C
+#define osRunQueue                      0x80097E18
+#define osThreadTail                    0x80097E10
+#define osRunningThread                 0x80097E20
+#define gFaultMgr                       0x8009C480
+#define gGraphThread                    0x801F8608
+#define sGraphStack                     0x801F87B8
+#define sGraphStack_top                 0x801F9FB8
+#define gFlashSaveStartPages            0x801C67C8
+#define gFlashSaveNumPages              0x801C67F0
+#define osPiAccessQueueEnabled          0x80097EA0
+#define osSiAccessQueueEnabled          0x80097E30
+#define osPiDevMgr                     0x80097E70
+#define osViDevMgr                     0x80098160
+#define gDmaMgrDmaBuffSize             0x80096B50
+#define bootSegmentBssStart            0x80099500
+#define sCartRomNeedsInit              0x800980D0
+
 // Data.
 #define gActorOverlayTable               ((ActorOverlay*)            ActorOverlayTableAddr)
 #define gSaveContext                     (*(SaveContext*)            SaveContextAddr)
@@ -285,6 +304,25 @@ extern size_t z2_strlen(const unsigned char* s);
 extern f32 z2_sqrtf(f32 f);
 extern void z2_osInvalICache(void* addr, u32 size);
 extern void z2_osInvalDCache(void* addr, u32 size);
+extern void z2_osCreateThread(void* thread, u32 id, void* entry, void* arg, void* sp, u8 prio);
+extern void z2_osStopThread(void* thread);
+extern void z2_osStartThread(void* thread);
+extern void z2_osSetThreadPri(void* thread, u8 prio);
+extern u32 z2_osDisableInt(void);
+extern void z2_osRestoreInt(u32 mask);
+extern void z2_osSetCompare(u32 compare);
+extern u32 z2_osGetCount(void);
+extern void* z2_osGetActiveQueue(void);
+extern void z2_Fault_Sleep(u32 msec);
+extern void z2_Fault_UpdatePadImpl(void);
+extern void z2_FaultDrawer_SetBackColor(u16 color);
+extern void z2_FaultDrawer_SetForeColor(u16 color);
+extern void z2_FaultDrawer_FillScreen(void);
+extern void z2_FaultDrawer_DrawText(s32 x, s32 y, const char* fmt, ...);
+extern s32 z2_SysFlashrom_IsInit(void);
+extern void z2_SysFlashrom_WriteDataAsync(void* addr, u32 pageNum, u32 pageCount);
+extern s32 z2_SysFlashrom_AwaitResult(void);
+extern void z2_sram_build(void* sramCtx);
 
 // Function Prototypes (RNG).
 extern u32 z2_RngInt(void);

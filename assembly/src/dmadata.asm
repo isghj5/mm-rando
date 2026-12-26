@@ -1,6 +1,11 @@
 ; DMA Table constants
 .definelabel G_DMA_TABLE, 0x1A500
 
+; Boot segment (file 0x1000 = RAM 0x80080000; bootproc 0x80080060 is at file 0x1060)
+.definelabel G_BOOT_FILE, 0x1000
+.definelabel G_BOOT_RAM, 0x80080000
+.definelabel G_BOOT_DELTA, (G_BOOT_RAM - G_BOOT_FILE) ; 0x8007F000
+
 ; Overlay: code
 .definelabel G_CODE_FILE, 0xB3C000
 .definelabel G_CODE_RAM, 0x800A5AC0

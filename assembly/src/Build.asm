@@ -44,6 +44,7 @@
 .include "Chest.Patch.asm"
 .include "ChestGame.Patch.asm"
 .include "CollisionCheck.Patch.asm"
+.include "CrashRecovery.Patch.asm"
 .include "Cows.Patch.asm"
 .include "Dampe.Patch.asm"
 .include "DekuScrubPlaygroundElevator.Patch.asm"

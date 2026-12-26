@@ -123,8 +123,9 @@ namespace MMR.Randomizer.Asm
         /// <returns>true if relevant, false if not.</returns>
         public static bool IsAddressRelevant(uint address)
         {
-            // If patch address is before or within MMFile table, ignore.
-            return TABLE_END <= address;
+            // Boot segment (0x1060-0x1A500) is a legitimate MMFile and safe to
+            // write; only the MMFile table itself (0x1A500-TABLE_END) is off-limits.
+            return (0x1060 <= address && address < 0x1A500) || TABLE_END <= address;
         }
 
         /// <summary>
@@ -172,7 +173,7 @@ namespace MMR.Randomizer.Asm
         public void WriteToROM(Symbols symbols)
         {
             foreach (var data in _data)
-                if (TABLE_END <= data.Address && data.Address < symbols.PayloadStart)
+                if (IsAddressRelevant(data.Address) && data.Address < symbols.PayloadStart)
                     ReadWriteUtils.WriteToROM((int)data.Address, data.Data);
         }
     }
