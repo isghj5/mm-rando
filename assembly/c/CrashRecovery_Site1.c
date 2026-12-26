@@ -10,12 +10,10 @@ IN_SITE1 void spawn_hook(void) {
     //   During an audio crash, the live graph thread would keep drawing over the crash screen. 
     // osStopThread is a no-op if it already faulted.
     stop_graph_thread();
-    /* Via the noinline helper in .site2: a direct store here miscompiles
-     * under gcc 16.2 (one shared sw for both status paths). */
     set_status(STATUS_SAVING);
-    /* Fresh OSThread struct, not gGraphThread (see its definition): reusing
-     * the faulted thread made its tlnext point at itself, poisoning every
-     * later queue walk. Stack is the stopped graph thread's sGraphStack. */
+    // Fresh OSThread struct, not gGraphThread (see its definition): 
+    // reusing the faulted thread made its tlnext point at itself, poisoning every later queue walk. 
+    // Stack is the stopped graph thread's sGraphStack.
     z2_osCreateThread((void*)gRecoveryThread, Z_THREAD_ID_GRAPH,
                       (void*)recovery_body, (void*) NULL,
                       (void*)sGraphStack_top, RECOVERY_PRIORITY);
@@ -25,7 +23,7 @@ IN_SITE1 void spawn_hook(void) {
 /* End-page hook: replaces `jal Fault_WaitForInput` at 0x80083B08. 
  * Waits (capped) for a terminal recovery status, draws the status screen, 
  * then waits for 'A' (reset) or 'B' (back to first page). 
- * 'B' is a plain return: ra is the page loop's back-edge at 0x80083B10, so returning re-enters the loop with callee-saved state intact.
+ * 'B' is a plain return: ra is the page loop's back-edge at 0x80083B10, so returning re-enters the loop.
  */
 IN_SITE1 void endpage_hook(void) {
     u32 waited = 0;
@@ -40,7 +38,7 @@ IN_SITE1 void endpage_hook(void) {
         z2_Fault_Sleep(16);
     }
 
-    /* Status screen: fill color plus a status line. */
+    // Status screen: fill color plus a status line.
     z2_FaultDrawer_SetForeColor(COLOR_WHITE);
     z2_FaultDrawer_SetBackColor(gCrStatus == STATUS_SAVED ? COLOR_GREEN : COLOR_RED);
     z2_FaultDrawer_FillScreen();
@@ -52,19 +50,18 @@ IN_SITE1 void endpage_hook(void) {
     z2_FaultDrawer_DrawText(64, 100, gStrThankYou);
     z2_FaultDrawer_DrawText(64, 110, gStrDebugger);
 
-    /* Poll A / B. Pad read via the noinline helper in .site2: a direct read
-     * here miscompiles under gcc 16.2 (the B test reuses v0 from the A
-     * test's signed load). */
+    // Poll A / B. Pad read via the noinline helper in .site2: 
+    // a direct read here miscompiles under gcc 16.2 (the B test reuses v0 from the A test's signed load).
     for (;;) {
         z2_Fault_Sleep(16);
         z2_Fault_UpdatePadImpl();
         {
             u16 btn = read_inputs_btn();
             if (btn & BTN_A) {
-                reset_stub();          /* A -> boot jump (never returns) */
+                reset_stub();      // A -> boot jump (never returns)
             }
             if (btn & BTN_B) {
-                return;          /* B -> back-edge (0x80083B10) re-enters the page loop */
+                return;            // B -> back-edge (0x80083B10) re-enters the page loop 
             }
         }
     }
