@@ -31,8 +31,8 @@ $(OBJECTS): %.o: %.c
 $(KALEIDOOBJS): %.o: %.c
 	$(CC) -c $< -o $@ $(CFLAGS)
 
-# Crash-recovery sites: freestanding, no builtin calls (same flags as
-# crash-recovery/build.sh, which is load-bearing for the drain walk).
+# Crash-recovery sites: freestanding, no builtin calls. CFLAGS above are
+# load-bearing for the drain walk (see CrashRecovery_Site2.c).
 CrashRecovery_Site1.o: CrashRecovery_Site1.c
 	$(CC) -c $< -o $@ $(CFLAGS) -ffreestanding -fno-builtin
 
