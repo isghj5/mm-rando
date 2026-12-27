@@ -44,11 +44,11 @@ IN_SITE1 void endpage_hook(void) {
     z2_FaultDrawer_FillScreen();
     z2_FaultDrawer_SetBackColor(COLOR_BLACK);
 
-    z2_FaultDrawer_DrawText(64, 80,  gStrCongrat);
-    z2_FaultDrawer_DrawText(64, 90,  gCrStatus == STATUS_SAVED ? gStrSaved :
+    z2_FaultDrawer_DrawText(64, 80,  gCrStatus == STATUS_SAVED ? gStrSaved :
                                 (gCrStatus == STATUS_SKIPPED ? gStrSkipped : gStrFailed));
-    z2_FaultDrawer_DrawText(64, 100, gStrThankYou);
-    z2_FaultDrawer_DrawText(64, 110, gStrDebugger);
+    z2_FaultDrawer_DrawText(64, 90,  gStrPressA);
+    z2_FaultDrawer_DrawText(64, 100, gStrPressB);
+    z2_FaultDrawer_DrawText(64, 110, gStrReport);
 
     // Poll A / B. Pad read via the noinline helper in .site2: 
     // a direct read here miscompiles under gcc 16.2 (the B test reuses v0 from the A test's signed load).

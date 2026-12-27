@@ -1,15 +1,11 @@
 /* Shared declarations for the crash-recovery injection.
  *
- * Site 1 (.site1, boot segment) holds the fault/end-page hooks; site 2
- * (.site2/.site2d, code segment) holds the recovery thread, reset stub and
- * shared data. External game functions are the z2_* externs in
- * z64addresses.h; external data uses the raw-address macros there. The two
- * object files are resolved across sites by armips importobj (site 2 first).
+ * Site 1 (.site1, boot segment) holds the fault/end-page hooks.
+ * site 2 (.site2/.site2d, code segment) holds the recovery thread, reset stub and shared data. 
  *
- * Build with -O1 only (Makefile CFLAGS): gcc 16.2 miscompiles
- * constant-address loads at -Os/-O2, and -fno-reorder-blocks is required
- * for the drain walk in CrashRecovery_Site2.c.
+ * Build with -O1 only (Makefile CFLAGS): -fno-reorder-blocks is required for the drain walk in CrashRecovery_Site2.c.
  */
+
 #ifndef CRASH_RECOVERY_H
 #define CRASH_RECOVERY_H
 
@@ -19,14 +15,15 @@
 #define IN_SITE1  __attribute__((used, section(".site1")))  /* 0x8008633C */
 #define IN_SITE2  __attribute__((used, section(".site2")))  /* 0x800E8784 */
 #define IN_SITE2D __attribute__((used, section(".site2d"))) /* data, after .site2 */
-#define STATUS_NOT_ATTEMPTED 0u
-#define STATUS_SAVING        1u
-#define STATUS_SAVED         2u
-#define STATUS_FAILED        3u
-#define STATUS_SKIPPED       4u
 
-#define BTN_A 0x8000u
-#define BTN_B 0x4000u
+#define STATUS_NOT_ATTEMPTED 0
+#define STATUS_SAVING        1
+#define STATUS_SAVED         2
+#define STATUS_FAILED        3
+#define STATUS_SKIPPED       4
+
+#define BTN_A 0x8000
+#define BTN_B 0x4000
 
 #define Z_PRIORITY_FLASHROM 13 /* drain-walk target */
 #define Z_THREAD_ID_GRAPH   4  /* recovery reuses the graph thread id */
@@ -51,14 +48,14 @@
 #define COLOR_BLACK  GPACK5551(  0,   0,   0, 0)
 
 /* ---- struct offsets ----------------------------------------------------- */
-#define OFF_FaultMgr_faultedThread 0x7D0u /* OSThread* (fault.h:99) */
-#define OFF_FaultMgr_inputs        0x7E4u /* Input[4]   (fault.h:104) */
-#define OFF_SaveContext_flashSaveAvail 0x3F3Fu /* u8 (z64save.h:465) */
-#define OFF_SaveContext_fileNum         0x3CA0u /* s32 (z64save.h:361); 0xFF = none */
-#define OFF_PlayState_sramCtx     0x46B8u /* SramContext (z64play.h:58) */
-#define OFF_SramContext_saveBuf   0x04u   /* u8* (z64save.h:195) */
+#define OFF_FaultMgr_faultedThread      0x7D0  // OSThread* (fault.h:99)
+#define OFF_FaultMgr_inputs             0x7E4  // Input[4]   (fault.h:104)
+#define OFF_SaveContext_flashSaveAvail  0x3F3F // u8 (z64save.h:465)
+#define OFF_SaveContext_fileNum         0x3CA0 // s32 (z64save.h:361); 0xFF = none
+#define OFF_PlayState_sramCtx           0x46B8 // SramContext (z64play.h:58)
+#define OFF_SramContext_saveBuf         0x04   // u8* (z64save.h:195)
 
-/* External data accessors (raw addresses from z64addresses.h). */
+// External data accessors (raw addresses from z64addresses.h).
 #define inputs0_press_button (*(u16*)(gFaultMgr + OFF_FaultMgr_inputs + 0x0Cu))
 #define flashSaveAvailable   (*(u8*)(SaveContextAddr + OFF_SaveContext_flashSaveAvail))
 #define saveFileNum         (*(s32*)(SaveContextAddr + OFF_SaveContext_fileNum))
@@ -68,21 +65,19 @@
 extern volatile u32 gCrStatus;   /* 0..4 (see STATUS_*) */
 extern volatile u32 gCrAttempt;  /* telemetry only; never gates */
 extern volatile u32 gResetTrace; /* reset_stub stage marker */
-extern volatile u32 gEndgTrapFired; /* one-shot EnDg test-trap arming flag */
 extern u8 gRecoveryThread[];     /* fresh OSThread struct (0x1B0 B) */
 extern char gStrSaved[];
 extern char gStrFailed[];
 extern char gStrSkipped[];
-extern char gStrCongrat[];
-extern char gStrThankYou[];
-extern char gStrDebugger[];
+extern char gStrPressA[];
+extern char gStrPressB[];
+extern char gStrReport[];
 
 /* Cross-site functions. */
 void spawn_hook(void);   /* Site 1 */
 void endpage_hook(void); /* Site 1 */
 void recovery_body(void); /* Site 2 */
 void reset_stub(void);   /* Site 2 */
-void endg_trap_stub(void); /* Site 2, test trap only */
 /* Helpers in .site2, called from .site1 hooks; noinline on purpose. */
 void set_status(u32 v);
 void stop_graph_thread(void);
