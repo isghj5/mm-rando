@@ -51,6 +51,13 @@ typedef struct {
     f32 r, g, b, a;
 } Color_RGBAf;
 
+// Packed RGBA5551 colors (16-bit: 5-bit r/g/b, 1-bit a), using
+// GPACK_RGBA5551 from n64/gbi.h (included via n64.h).
+#define COLOR_WHITE  GPACK_RGBA5551(255, 255, 255, 1)
+#define COLOR_RED    GPACK_RGBA5551(240,   0,   0, 1) /* mirrors Fault_FillScreenRed */
+#define COLOR_GREEN  GPACK_RGBA5551(  0, 240,   0, 1)
+#define COLOR_BLACK  GPACK_RGBA5551(  0,   0,   0, 0)
+
 typedef ColorRGB8 RGB8;
 typedef ColorRGB8 RGB;
 typedef ColorRGBA8 RGBA8;

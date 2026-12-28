@@ -10,6 +10,7 @@
 #define CRASH_RECOVERY_H
 
 #include <z64.h>
+#include <controller.h> // BTN_A / BTN_B
 
 /* Section placement. */
 #define IN_SITE1  __attribute__((used, section(".site1")))  /* 0x8008633C */
@@ -22,30 +23,19 @@
 #define STATUS_FAILED        3
 #define STATUS_SKIPPED       4
 
-#define BTN_A 0x8000
-#define BTN_B 0x4000
-
 #define Z_PRIORITY_FLASHROM 13 /* drain-walk target */
 #define Z_THREAD_ID_GRAPH   4  /* recovery reuses the graph thread id */
 #define RECOVERY_PRIORITY   13 /* below fault (127), so pages keep drawing */
 
-#define OSThread_PRIORITY_OFF 0x04u /* s32 OSPri (os_thread.h:33) */
-#define OSThread_TLNEXT_OFF   0x0Cu /* OSThread* */
+#define OSThread_PRIORITY_OFF 0x04 /* s32 OSPri (os_thread.h:33) */
+#define OSThread_TLNEXT_OFF   0x0C /* OSThread* */
 
-#define SramContext_SIZE 0x28u /* z64save.h:204 */
+#define SramContext_SIZE 0x28 /* z64save.h:204 */
 
-/* Reset jumps straight to bootproc (entry.s PAD_TO 0x60), not entrypoint. */
-#define BOOTPROC_ENTRY 0x80080060u
-/* _bootSegmentBssEnd - _bootSegmentBssStart. */
-#define BOOT_BSS_SIZE 0x63B0u
-
-/* RGBA5551 packing (8-bit r/g/b, 1-bit a). */
-#define GPACK5551(r, g, b, a)           ((((r) << 8) & 0xF800) | (((g) << 3) & 0x07C0) | \
-                                         (((b) >> 2) & 0x003E) | ((a) & 1))
-#define COLOR_WHITE  GPACK5551(255, 255, 255, 1)
-#define COLOR_RED    GPACK5551(240,   0,   0, 1) /* mirrors Fault_FillScreenRed */
-#define COLOR_GREEN  GPACK5551(  0, 240,   0, 1)
-#define COLOR_BLACK  GPACK5551(  0,   0,   0, 0)
+// Reset jumps straight to bootproc (entry.s PAD_TO 0x60), not entrypoint.
+#define BOOTPROC_ENTRY 0x80080060
+// _bootSegmentBssEnd - _bootSegmentBssStart.
+#define BOOT_BSS_SIZE 0x63B0
 
 /* ---- struct offsets ----------------------------------------------------- */
 #define OFF_FaultMgr_faultedThread      0x7D0  // OSThread* (fault.h:99)
@@ -58,10 +48,10 @@
 // External data accessors (raw addresses from z64addresses.h).
 #define inputs0_press_button (*(u16*)(gFaultMgr + OFF_FaultMgr_inputs + 0x0Cu))
 #define flashSaveAvailable   (*(u8*)(SaveContextAddr + OFF_SaveContext_flashSaveAvail))
-#define saveFileNum         (*(s32*)(SaveContextAddr + OFF_SaveContext_fileNum))
-#define play_saveBuf        (*(u8**)(GlobalContextAddr + OFF_PlayState_sramCtx + OFF_SramContext_saveBuf))
+#define saveFileNum          (*(s32*)(SaveContextAddr + OFF_SaveContext_fileNum))
+#define play_saveBuf         (*(u8**)(GlobalContextAddr + OFF_PlayState_sramCtx + OFF_SramContext_saveBuf))
 
-/* Our data (defined in CrashRecovery_Site2.c, .site2d). */
+// Our data (defined in CrashRecovery_Site2.c, .site2d).
 extern volatile u32 gCrStatus;   /* 0..4 (see STATUS_*) */
 extern volatile u32 gCrAttempt;  /* telemetry only; never gates */
 extern volatile u32 gResetTrace; /* reset_stub stage marker */
@@ -73,12 +63,12 @@ extern char gStrPressA[];
 extern char gStrPressB[];
 extern char gStrReport[];
 
-/* Cross-site functions. */
-void spawn_hook(void);   /* Site 1 */
-void endpage_hook(void); /* Site 1 */
-void recovery_body(void); /* Site 2 */
-void reset_stub(void);   /* Site 2 */
-/* Helpers in .site2, called from .site1 hooks; noinline on purpose. */
+// Cross-site functions.
+void spawn_hook(void);    // Site 1
+void endpage_hook(void);  // Site 1
+void recovery_body(void); // Site 2
+void reset_stub(void);    // Site 2
+// Helpers in .site2, called from .site1 hooks; noinline on purpose.
 void set_status(u32 v);
 void stop_graph_thread(void);
 u16 read_inputs_btn(void);
