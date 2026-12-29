@@ -437,20 +437,20 @@ namespace MMR.Randomizer
                                 #endif
 
                                 log.AppendLine($" in scene [{scene.SceneEnum}]m[{mapIndex}]r[{mapActor.RoomActorIndex}]v[{mapActor.OldVariant.ToString("X4")}]" +
-                                    $" actor: [0x{mapActor.OldVariant.ToString("X4")}][{mapActor.Name}] was " + itemText);
+                                    $" actor: [0x{mapActor.OldVariant.ToString("X4")}][{mapActor.OldName}] was " + itemText);
                                 continue;
                             }
 
                             if ( ! matchingStandaloneActor.SortedVariants.Any(subArray => subArray.Contains(mapActor.OldVariant)))
                             {
-                                log.AppendLine($" in scene [{scene.SceneEnum}][{mapIndex}] standalone was skipped over: [0x{mapActor.OldVariant.ToString("X4")}][{mapActor.Name}]");
+                                log.AppendLine($" in scene [{scene.SceneEnum}][{mapIndex}] standalone was skipped over: [0x{mapActor.OldVariant.ToString("X4")}][{mapActor.OldName}]");
                                 continue; // non valid
                             }
 
                             var replacementChance = matchingStandaloneActor.GetRemovalChance();
                             if (randomRoll > replacementChance)
                             {
-                                log.AppendLine($" in scene [{scene.SceneEnum}][{mapIndex}] standalone was randomly ignored: [0x{mapActor.OldVariant.ToString("X4")}][{mapActor.Name}]");
+                                log.AppendLine($" in scene [{scene.SceneEnum}][{mapIndex}] standalone was randomly ignored: [0x{mapActor.OldVariant.ToString("X4")}][{mapActor.OldName}]");
                                 continue; // blocked by roll
                             }
 
