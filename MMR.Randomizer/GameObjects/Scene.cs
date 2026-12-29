@@ -823,7 +823,8 @@ namespace MMR.Randomizer.GameObjects
         // replaced by 12 platforms and one elevator
         // (12x28,16) + (12,8) = 348, and that is 20 over the limit
         // 348 - 192 - 22 = 134 max poly
-        [DynaHeadroom(130, 116, room: 2)]  // 116 is estimate
+        //[DynaHeadroom(130, 116, room: 2)]  // 116 is estimate
+        [DynaHeadroom(100, 100)] // we got a crash in room three with no idea how much was used, no log, but we can be conservative here, let's not assume just one room is an issue
         [EnemizerSceneEnemyReplacementBlock(Actor.ClayPot,
             Actor.En_Ani, Actor.GaboraBlacksmith, Actor.BomberHideoutGuard, // their talk box is so big they can dialogue block the flower
             Actor.Takaraya, Actor.Secretary, Actor.DekuKing, Actor.InjuredKoume, Actor.GoronElder, Actor.GoronKid, Actor.MadamAroma,
