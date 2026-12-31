@@ -4092,7 +4092,8 @@ namespace MMR.Randomizer.GameObjects
         [RemovalChance(75)] // miniboss
         [DynaAttributes(10, 8)]
         [GroundVariants(0x0)]
-        [VariantsWithRoomMax(max: 0, variant: 0)]
+        //[VariantsWithRoomMax(max: 0, variant: 0)] // we have working wizrobe now
+        [UnkillableAllVariants]
         WizrobeSpawnBlock = 0x15E, // En_Wiz_Brock
 
         [FileID(317)]
