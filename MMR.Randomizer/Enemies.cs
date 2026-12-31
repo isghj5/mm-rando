@@ -2089,10 +2089,12 @@ namespace MMR.Randomizer
                             NewV = replacement.ObjectIndex(),
                             ChosenV = replacement.ObjectIndex()
                         });
+
+                        // in the event of weight culling, the actor might not exist in candidates, force now
                         var cullCheck = thisSceneData.AcceptableCandidates.Find(act => act.ActorEnum == replacement);
                         var injectedCanidate = InjectedActors.Find(act => act.ObjectId == target.ObjectIndex());
                         if (injectedCanidate == null // no new actor uses this object
-                            && cullCheck == null) // and the old actor is missing, it must have been weight excluded, add again for testing
+                            || cullCheck == null) // and the old actor is missing, it must have been weight excluded, add again for testing
                         {
                             var newActor = ReplacementCandidateList.Find(act => act.ActorEnum == replacement);
                             Debug.Assert(newActor != null); // cannot find actor, enemizer?
@@ -2122,7 +2124,7 @@ namespace MMR.Randomizer
 
                 // bug: if the main actor is set to never spawn, and you use this for a new injected actor, the main actor will be added to the list
 
-                //if (TestHardSetObject(GameObjects.Scene.TerminaField, ActorEnum.Leever, ActorEnum.CowFigurine)) continue;
+                if (TestHardSetObject(GameObjects.Scene.TerminaField, ActorEnum.Leever, ActorEnum.Wizrobe)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.SouthClockTown, ActorEnum.BuisnessScrub, ActorEnum.BeanSeller)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.Grottos, ActorEnum.SoftSoilAndBeans, ActorEnum.PunchableStoneTowerPillars)) continue;
                 //if (TestHardSetObject(GameObjects.Scene.Grottos, ActorEnum.Dodongo, ActorEnum.Stalchild)) continue;
